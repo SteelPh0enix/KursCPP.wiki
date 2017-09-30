@@ -41,7 +41,7 @@ Z głównych cech C++’a chciałbym wyróżnić:
 
 ## Wybór środowiska
 
-Okej, znamy zarys języka, teraz potrzebujemy miejsca w którym będziemy mogli wygodnie tworzyć nas kod, oraz go uruchamiać. Najwygodniejszym narzędziem będzie **IDE** *(Integrated Development Environment)* – narzędzie, które typowo zawiera w sobie edytor kodu, wsparcie dla kompilatora i systemu budowania ((build system)(, oraz debugera i ewentualnych wtyczek, ułatwiających integrację środowiska z zewnętrznymi narzędziami. Poniżej przedstawię i opiszę krótko kilka darmowych środowisk, które mogą cię zainteresować
+Okej, znamy zarys języka, teraz potrzebujemy miejsca w którym będziemy mogli wygodnie tworzyć nas kod, oraz go uruchamiać. Najwygodniejszym narzędziem będzie **IDE** *(Integrated Development Environment)* – narzędzie, które typowo zawiera w sobie edytor kodu, wsparcie dla kompilatora i systemu budowania *(build system)*, oraz debugera i ewentualnych wtyczek, ułatwiających integrację środowiska z zewnętrznymi narzędziami. Poniżej przedstawię i opiszę krótko kilka darmowych środowisk, które mogą cię zainteresować
 
 ### Code::Blocks
 
@@ -49,3 +49,5 @@ Code::Blocks jest sympatycznym, multiplatformowym IDE, dobrym dla początkujący
 
 *Uwaga: Jeśli chcesz z niego skorzystać, upewnij się że pobierasz wersję z MinGW, ponieważ jeśli pobierzesz czystą i nie masz na komputerze żadnego kompilatora, nie będziesz mógł niczego skompilować*
 ![alt-text](./codeblocks_with_compiler.png "Wybór prawidłowej wersji Code::Blocks")
+
+<span style="color:blue"></span>
