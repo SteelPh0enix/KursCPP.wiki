@@ -1,1 +1,1 @@
-Jeśli masz jakieś pytania lub propozycje, [skontaktuj się ze mną](https://fb.com/steelph0enix)
+Jeśli masz jakieś pytania lub propozycje, [skontaktuj się ze mną](https://fb.com/steelph0enix) :suspect:
