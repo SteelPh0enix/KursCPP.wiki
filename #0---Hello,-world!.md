@@ -48,7 +48,7 @@ Okej, znamy zarys języka, teraz potrzebujemy miejsca w którym będziemy mogli 
 [Code::Blocks](http://www.codeblocks.org/) jest sympatycznym, multiplatformowym IDE, dobrym dla początkujących. Wygląda nieco topornie, ale jest prosty w obsłudze i działa out-of-the-box. Bardzo popularny wybór wśród początkujących.
 
 *Uwaga: Jeśli chcesz z niego skorzystać, upewnij się że pobierasz wersję z MinGW, ponieważ jeśli pobierzesz czystą i nie masz na komputerze żadnego kompilatora, nie będziesz mógł niczego skompilować*
-![alt-text](./codeblocks_with_compiler.png "Wybór prawidłowej wersji Code::Blocks")
+![alt-text](./img/codeblocks_with_compiler.png "Wybór prawidłowej wersji Code::Blocks")
 
 #### Zalety C::B
 
