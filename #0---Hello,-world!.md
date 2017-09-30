@@ -45,7 +45,7 @@ Okej, znamy zarys języka, teraz potrzebujemy miejsca w którym będziemy mogli 
 
 ### Code::Blocks
 
-Code::Blocks jest sympatycznym, multiplatformowym IDE, dobrym dla początkujących. Wygląda nieco topornie, ale jest prosty w obsłudze i działa out-of-the-box. Bardzo popularny wybór wśród początkujących.
+[Code::Blocks](http://www.codeblocks.org/) jest sympatycznym, multiplatformowym IDE, dobrym dla początkujących. Wygląda nieco topornie, ale jest prosty w obsłudze i działa out-of-the-box. Bardzo popularny wybór wśród początkujących.
 
 *Uwaga: Jeśli chcesz z niego skorzystać, upewnij się że pobierasz wersję z MinGW, ponieważ jeśli pobierzesz czystą i nie masz na komputerze żadnego kompilatora, nie będziesz mógł niczego skompilować*
 ![alt-text](./codeblocks_with_compiler.png "Wybór prawidłowej wersji Code::Blocks")
@@ -68,7 +68,7 @@ Code::Blocks jest sympatycznym, multiplatformowym IDE, dobrym dla początkujący
 
 ### Visual Studio 2017 (Community)
 
-Wersja 2017 Visual Studio przychodzi z kompilatorem Visual C++, oraz ogromnym zestawem narzędzi pomagających testować, optymalizować, debugować i pisać nasz kod. Jako początkujący programista prawdopodobnie nie użyjesz 90% z nich, ale jeśli chcesz mieć trochę większe i bardziej zaawansowane IDE, oraz nie przeszkadza ci brak wieloplatformowości – to może być dobry wybór.
+[Visual Studio 2017](https://www.visualstudio.com/) w wersji Community przychodzi z kompilatorem Visual C++, oraz ogromnym zestawem narzędzi pomagających testować, optymalizować, debugować i pisać nasz kod. Jako początkujący programista prawdopodobnie nie użyjesz 90% z nich, ale jeśli chcesz mieć trochę większe i bardziej zaawansowane IDE, oraz nie przeszkadza ci brak wieloplatformowości – to może być dobry wybór.
 
 #### Zalety VS17
 
@@ -86,7 +86,7 @@ Wersja 2017 Visual Studio przychodzi z kompilatorem Visual C++, oraz ogromnym ze
 
 ### Qt Creator (Community)
 
-Qt to framework przeznaczony głównie do aplikacji okienkowych w języku C++, ale oprócz tego posiada mnóstwo bibliotek, które bardzo ułatwiają życie. Nas jednak framework sam z siebie na razie nie interesuje, bardziej interesuje nas IDE, które jest częścią tego frameworka  – Qt Creator. Jest to bardzo fajne i przyjemne środowisko w którym możemy bez problemu tworzyć aplikacje zarówno w Qt, jak i w czystym C/C++. Prosty debuger, przyjemny edytor, wsparcie dla wtyczek, ładny wygląd, niemałe możliwości konfiguracji, wieloplatformowość i sympatyczny build system – qmake – powodują że jest to mój osobisty numer jeden, jeśli chodzi o środowiska.
+[Qt](https://www.qt.io/) to framework przeznaczony głównie do aplikacji okienkowych w języku C++, ale oprócz tego posiada mnóstwo bibliotek, które bardzo ułatwiają życie. Nas jednak framework sam z siebie na razie nie interesuje, bardziej interesuje nas IDE, które jest częścią tego frameworka  – Qt Creator. Jest to bardzo fajne i przyjemne środowisko w którym możemy bez problemu tworzyć aplikacje zarówno w Qt, jak i w czystym C/C++. Prosty debuger, przyjemny edytor, wsparcie dla wtyczek, ładny wygląd, niemałe możliwości konfiguracji, wieloplatformowość i sympatyczny build system – qmake – powodują że jest to mój osobisty numer jeden, jeśli chodzi o środowiska.
 
 #### Zalety Qt Creatora
 
