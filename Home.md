@@ -1,2 +1,2 @@
 # Kurs C++
-Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne rozdziały mojego kursu, jak i również losowe artykuły na temat różnych aspektów tego języka, pisane w tak zwanym międzyczasie. Poniżej znajdziesz listę rozdziałów mojego kursu, oraz linki do artykułów.
+Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne rozdziały mojego kursu, jak i również losowe artykuły na temat różnych aspektów tego języka, pisane w tak zwanym międzyczasie. Po prawej stronie znajdziesz listę z rozdziałami kursu, oraz pojedynczymi artykułami. W [repozytorium](https://github.com/SteelPh0enix/KursCPP) znajdziesz kod do poszczególnych części kursu oraz artykułów.
