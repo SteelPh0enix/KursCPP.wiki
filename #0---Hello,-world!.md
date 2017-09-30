@@ -50,7 +50,7 @@ Code::Blocks jest sympatycznym, multiplatformowym IDE, dobrym dla początkujący
 *Uwaga: Jeśli chcesz z niego skorzystać, upewnij się że pobierasz wersję z MinGW, ponieważ jeśli pobierzesz czystą i nie masz na komputerze żadnego kompilatora, nie będziesz mógł niczego skompilować*
 ![alt-text](./codeblocks_with_compiler.png "Wybór prawidłowej wersji Code::Blocks")
 
-#### Zalety
+#### Zalety C::B
 
 * **Wieloplatformowe oraz open-source** – działa na Windowsie, Linuxie oraz iOSie, jeśli nie ma go na nasz system/dystrybucję można go bez problemu skompilować.
 
@@ -60,8 +60,82 @@ Code::Blocks jest sympatycznym, multiplatformowym IDE, dobrym dla początkujący
 
 * **Wsparcie dla wtyczek** – jeśli nie mamy jakiejś funkcjonalności, zawsze możemy poszukać wtyczki która nam tą funkcjonalność zaoferuje.
 
-#### Wady
+#### Wady C::B
 
 * **Toporny wygląd** – Wygląd, oraz standardowe ułożenie toolbarów, zakładek i okienek pozostawia trochę do życzenia i nie daje nam maksymalnego pola pracy, ale zawsze można to przekonfigurować.
 
-* **Brak wbudowanego ciemnego motywu** – ciemny motyw to dar z niebios, który powoduje że oczy męczą się znacznie mniej podczas programowania. Niestety, Code::Blocks o nim nie słyszał, i żeby mieć ciemny motyw trzeba trochę pobawić się z konfiguracją
+* **Brak wbudowanego ciemnego motywu** – ciemny motyw to dar z niebios, który powoduje że oczy męczą się znacznie mniej podczas programowania. Niestety, Code::Blocks o nim nie słyszał, i żeby mieć ciemny motyw trzeba trochę pobawić się z konfiguracją.
+
+### Visual Studio 2017 (Community)
+
+Wersja 2017 Visual Studio przychodzi z kompilatorem Visual C++, oraz ogromnym zestawem narzędzi pomagających testować, optymalizować, debugować i pisać nasz kod. Jako początkujący programista prawdopodobnie nie użyjesz 90% z nich, ale jeśli chcesz mieć trochę większe i bardziej zaawansowane IDE, oraz nie przeszkadza ci brak wieloplatformowości – to może być dobry wybór.
+
+#### Zalety VS17
+
+* **Duża ilość wbudowanych narzędzi** – Visual przychodzi z bardzo przyjemnym debugerem, obsługą wtyczek, szerokimi możliwościami konfiguracyjnymi projektu, generalnie – czego dusza zapragnie. Każdy znajdzie coś dla siebie, a jeśli nie, to wystarczy poszukać w menadżerze wtyczek.
+
+* **Wysoka konfigurowalność** – Wersja 2017 wprowadziła trochę zmian do procesu instalacji, powodując to, że mamy teraz szerszy wybór tego, co chcemy tak na prawdę zainstalować. A Visual wspiera kilka technologii, które w przyszłym programowaniu mogą nam się przydać, więc jeśli myślimy przyszłościowo to możemy zacząć się nim interesować.
+
+* **Ciemny motyw** – Visual ma bardzo przyjemny dla oka ciemny motyw, dzięki któremu nasze oczy się tak nie męczą, jak podczas używania jasnego motywu.
+
+#### Wady VS17
+
+* **Waga** – Niestety, ilość rzeczy jakie są w Visuala wbudowane powoduje to, że jest on dość ciężki i nieco powolny. Nic za darmo.
+
+* **Brak wieloplatformowości, poniekąd** – Visual jest niestety przeznaczony tylko i wyłącznie na Windowsa. Co prawda, oferuje pisanie kodu na Linuxa, ale osobiście tego jeszcze nie testowałem, więc nie mogę się wypowiedzieć na temat skuteczności tego rozwiązania.
+
+### Qt Creator (Community)
+
+Qt to framework przeznaczony głównie do aplikacji okienkowych w języku C++, ale oprócz tego posiada mnóstwo bibliotek, które bardzo ułatwiają życie. Nas jednak framework sam z siebie na razie nie interesuje, bardziej interesuje nas IDE, które jest częścią tego frameworka  – Qt Creator. Jest to bardzo fajne i przyjemne środowisko w którym możemy bez problemu tworzyć aplikacje zarówno w Qt, jak i w czystym C/C++. Prosty debuger, przyjemny edytor, wsparcie dla wtyczek, ładny wygląd, niemałe możliwości konfiguracji, wieloplatformowość i sympatyczny build system – qmake – powodują że jest to mój osobisty numer jeden, jeśli chodzi o środowiska.
+
+#### Zalety Qt Creatora
+
+* **Wieloplatformowość** – Qt Creator, tak samo jak framework Qt, jest dostępny na Windowsa, Linuxa i Maca.
+
+* **Wygląd** – Qt Creator jest fajny, przejrzysty, i minimalistyczny, co pozwala skupić się na pisaniu kodu.
+
+* **Wsparcie dla GCC oraz VC++, oraz duża ilość wbudowanych wtyczek** – Qt Creator pozwala nam na kompilację zarówno używając Visual C++, jak i GCC *(MinGW, pod Windowsem)*. Oprócz tego ma wbudowane wsparcie dla systemów kontroli wersji (GitHub), formatowania kodu używając Clanga, oraz wielu innych rzeczy – mimo swojego „minimalizmu”, jest to dość rozbudowane narzędzie.
+
+* **Własny build system** – qmake jest jednym z najprzyjemniejszych build systemów z jakim się spotkałem. Jest też dobrze udokumentowany. W tej chwili nie będzie cię to za mocno interesować, ponieważ nie będziesz tworzyć żadnych większych projektów, ale w przyszłości wybór build systemu będzie miał znaczenie, a prostota qmake zdecydowanie przemawia za nim.
+
+#### Wady Qt Creatora
+
+* **Wymaga instalacji frameworka Qt** - Nie jest on wymagany bezpośrednio do działania Qt Creatora, ale bez frameworka Qt nie mamy qmake, czyli musimy używać CMake jako build systemu, który jest o wiele bardziej skomplikowany.
+
+### Inne środowiska
+
+Niżej wymienionych środowisk używałem przez krótki okres czasu, dlatego nie jestem w stanie rozwinąć się na ich temat, mimo to zasługują jednak na wzmiankę
+
+* **CodeLite** - nieduże środowisko przystosowane do pracy z PHP, JavaScriptem, C i C++. Jest dość lekkie i przyjemne, wymaga ręcznego zainstalowania kompilatora. Powiedział bym że jest to udoskonalony Code::Blocks. Niestety, miałem lekkie problemy z build systemem tego środowiska, lecz było to tak dawno temu że jest duża szansa na to, że te problemy już nie występują.
+
+* **CLion** - środowisko JetBrains, darmowe w wersji dla studentów i uczniów. Używa CMake jako build systemu, co przekłada się na to że konfiguracja projektów w nim niekoniecznie będzie najprzyjemniejszą rzeczą jaką będziemy musieli robić, ale z drugiej strony renoma środowisk programistycznych od JetBrains (PyCharm, IntelliJ) podpowiada mi że może to być dość dobre IDE.
+
+* **Dev-C++** - z tego IDE nie polecam korzystać. Przestarzałe, niewspierane, oraz jest w stanie przysporzyć BARDZO dużo problemów.
+
+## Hello, world
+
+Jeśli już wybrałeś swoje IDE, oraz odpowiednio je skonfigurowałeś – wypada sprawdzić czy działa. Stwórz nowy, pusty projekt, a następnie wrzuć do niego ten kod i spróbuj go skompilować i uruchomić:
+
+```cpp
+#include <iostream>
+
+int main() {
+    std::cout << "Hello, world!" << std::endl;
+}
+```
+
+Jeśli widzisz w terminalu napis `Hello, world!` – gratulacje, skompilowałeś swój pierwszy program i możesz kontynuować naukę!
+
+Natomiast, jeśli coś poszło nie tak, to…
+
+* **Upewnij się że pobrałeś IDE z kompilatorem** – typowo taka sytuacja zdarza się przy zabawie z Code::Blocksem, dlatego opisałem w spoilerze jaką wersję należy wybrać.
+
+* **Upewnij się że skopiowałeś powyższy kod, i nie zgubiłeś niczego po drodze** – każdy znak ma znaczenie
+
+* **Upewnij się że stworzyłeś odpowiedni projekt, oraz że kompilator jest skonfigurowany** – może wybrałeś zły typ projektu? Może IDE nie wykryło kompilatora, i musisz pogrzebać w ustawieniach żeby ustawić odpowiednie ścieżki? Najprościej będzie wygooglować problem (najlepiej po angielsku).
+
+* **Upewnij się że masz prawa zapisu do folderu z projektem** – rzadko się to zdarza, ale czasami problem bierze się stąd, że nie mamy praw do zapisu plików w folderze w którym chcemy stworzyć nasz projekt. Upewnij się że możesz tworzyć w nim pliki.
+
+* **Nie używaj polskich ani specjalnych znaków w nazwach projektów ani plików!** – generalnie, w kursie wszystkie komunikaty będę pisał w języku angielskim i tak samo będę nazywał pliki, ponieważ kompilatory, konsole i IDE mogą nie lubić się z polskimi znakami. Tobie też zalecam takie podejście.
+
+* **Jeśli sprawdziłeś wszystkie powyższe możliwości, i nadal ci coś nie działa – użyj Google**, jest bardzo duże prawdopodobieństwo że ktoś miał już taki problem przed tobą. Szansa na znalezienie odpowiedzi wzrasta kilkukrotnie przy wyszukiwaniu informacji w języku angielskim!
