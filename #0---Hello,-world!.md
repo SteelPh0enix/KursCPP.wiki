@@ -139,3 +139,5 @@ Natomiast, jeśli coś poszło nie tak, to…
 * **Nie używaj polskich ani specjalnych znaków w nazwach projektów ani plików!** – generalnie, w kursie wszystkie komunikaty będę pisał w języku angielskim i tak samo będę nazywał pliki, ponieważ kompilatory, konsole i IDE mogą nie lubić się z polskimi znakami. Tobie też zalecam takie podejście.
 
 * **Jeśli sprawdziłeś wszystkie powyższe możliwości, i nadal ci coś nie działa – użyj Google**, jest bardzo duże prawdopodobieństwo że ktoś miał już taki problem przed tobą. Szansa na znalezienie odpowiedzi wzrasta kilkukrotnie przy wyszukiwaniu informacji w języku angielskim!
+
+I tym miłym akcentem kończę tą część kursu.
