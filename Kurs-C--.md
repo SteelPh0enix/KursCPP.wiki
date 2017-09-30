@@ -1,0 +1,2 @@
+# Kurs C++
+Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne rozdziały mojego kursu, jak i również losowe artykuły na temat różnych aspektów tego języka, pisane w tak zwanym międzyczasie. Poniżej znajdziesz listę rozdziałów mojego kursu, oraz linki do artykułów.
