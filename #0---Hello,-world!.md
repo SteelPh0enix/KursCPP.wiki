@@ -50,4 +50,18 @@ Code::Blocks jest sympatycznym, multiplatformowym IDE, dobrym dla początkujący
 *Uwaga: Jeśli chcesz z niego skorzystać, upewnij się że pobierasz wersję z MinGW, ponieważ jeśli pobierzesz czystą i nie masz na komputerze żadnego kompilatora, nie będziesz mógł niczego skompilować*
 ![alt-text](./codeblocks_with_compiler.png "Wybór prawidłowej wersji Code::Blocks")
 
-<span style="color:blue"></span>
+#### Zalety
+
+* **Wieloplatformowe oraz open-source** – działa na Windowsie, Linuxie oraz iOSie, jeśli nie ma go na nasz system/dystrybucję można go bez problemu skompilować.
+
+* **Proste w użyciu** – nie ma zbędnych fajerwerków, działa od razu po instalacji, konfiguracja projektów i kompilatora jest uproszczona do granic możliwości.
+
+* **Posiada szablony projektów dla wielu bibliotek** – jeśli kiedyś zechcemy tworzyć coś, wykorzystując zewnętrzne biblioteki to Code::Blocks ułatwia konfigurację projektu pod daną bibliotekę, poprzez szablony. Niestety, niektóre są już przestarzałe, dlatego warto tak czy inaczej zajrzeć do dokumentacji danej biblioteki przed rozpoczęciem pracy z nią.
+
+* **Wsparcie dla wtyczek** – jeśli nie mamy jakiejś funkcjonalności, zawsze możemy poszukać wtyczki która nam tą funkcjonalność zaoferuje.
+
+#### Wady
+
+* **Toporny wygląd** – Wygląd, oraz standardowe ułożenie toolbarów, zakładek i okienek pozostawia trochę do życzenia i nie daje nam maksymalnego pola pracy, ale zawsze można to przekonfigurować.
+
+* **Brak wbudowanego ciemnego motywu** – ciemny motyw to dar z niebios, który powoduje że oczy męczą się znacznie mniej podczas programowania. Niestety, Code::Blocks o nim nie słyszał, i żeby mieć ciemny motyw trzeba trochę pobawić się z konfiguracją
