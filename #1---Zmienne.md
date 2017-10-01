@@ -14,3 +14,12 @@ int x;
 ```
 
 W tym zapisie, tworzymy zmienną typu `int` o nazwie `x`. Szczegółem wartym zapamiętania jest to, że na końcu tego **wyrażenia** dajemy średnik `;`.
+**Wyrażeniem** jest kawałek kodu wykonujący pewną czynność. Na przykład stworzenie zmiennej. Wyrażenia w języku C++ oddzielamy za pomocą średników, dlatego można (*ale niekoniecznie trzeba*) na przykład umieszczać kilka wyrażeń w jednej linijce kodu.
+
+Każda zmienna w języku C++ - z racji, że jest to język *statycznie typowany* - musi mieć swój określony typ. W tym przypadku jest to `int`, czyli *typ całkowitoliczbowy ze znakiem*, co oznacza że zmienna tego typu może trzymać wartości liczbowe bez przecinka - na przykład `12` lub `24952`, albo `-245`. O typach powiem w którejś z kolejnych części kursu, a niektóre z nich będę wprowadzał w międzyczasie.
+
+Nazewnictwo zmiennych ma kilka zasad.
+
+1. **Nazwa zmiennej nie może zaczynać się od cyfry**. Nazwy w stylu `0zmienna` albo `21x` nie są dozwolone.
+1. **Nazwa zmiennych może składać się jedynie ze znaków A-Z, a-z, 0-9 oraz `-` i `_`**. Nie wolno używać w nich innych znaków, na przykład spacji, ani specjalnych liter (typu `ąłęćźż`).
+1. **Nazwy zmiennych są case-sensitive**. Czyli, zmienna o nazwie ``Var`` i zmienna o nazwie ``var`` to dwie różne zmienne. Wielkośc liter ma znaczenie.
