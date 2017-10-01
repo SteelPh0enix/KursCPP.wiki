@@ -9,3 +9,5 @@ Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne roz
 [Część 1: Zmienne](./%231---Zmienne)
 
 ## Artykuły
+
+[Dlaczego `using namespace` to zła praktyka?](./Dlaczego-using-namespace-jest-złe)
