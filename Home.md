@@ -4,6 +4,7 @@ Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne roz
 
 ## Kurs języka C++
 
-[Część 0: Hello, world!](./%230---Hello,-world!)
+[Część 0: Hello, world!](./#0---Hello,-world!)
+[Część 1: Zmienne](./#---Zmienne)
 
 ## Artykuły

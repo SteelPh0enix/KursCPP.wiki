@@ -141,3 +141,5 @@ Natomiast, jeśli coś poszło nie tak, to…
 * **Jeśli sprawdziłeś wszystkie powyższe możliwości, i nadal ci coś nie działa – użyj Google**, jest bardzo duże prawdopodobieństwo że ktoś miał już taki problem przed tobą. Szansa na znalezienie odpowiedzi wzrasta kilkukrotnie przy wyszukiwaniu informacji w języku angielskim!
 
 I tym miłym akcentem kończę tą część kursu.
+
+[_Następna część: Zmienne_](./#1---Zmienne.md)
