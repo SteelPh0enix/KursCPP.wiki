@@ -18,8 +18,17 @@ W tym zapisie, tworzymy zmienną typu `int` o nazwie `x`. Szczegółem wartym za
 
 Każda zmienna w języku C++ - z racji, że jest to język *statycznie typowany* - musi mieć swój określony typ. W tym przypadku jest to `int`, czyli *typ całkowitoliczbowy ze znakiem*, co oznacza że zmienna tego typu może trzymać wartości liczbowe bez przecinka - na przykład `12` lub `24952`, albo `-245`. O typach powiem w którejś z kolejnych części kursu, a niektóre z nich będę wprowadzał w międzyczasie.
 
-Nazewnictwo zmiennych ma kilka zasad.
+### Zasady nazywania zmiennych
 
 1. **Nazwa zmiennej nie może zaczynać się od cyfry**. Nazwy w stylu `0zmienna` albo `21x` nie są dozwolone.
 1. **Nazwa zmiennych może składać się jedynie ze znaków A-Z, a-z, 0-9 oraz `-` i `_`**. Nie wolno używać w nich innych znaków, na przykład spacji, ani specjalnych liter (typu `ąłęćźż`).
-1. **Nazwy zmiennych są case-sensitive**. Czyli, zmienna o nazwie ``Var`` i zmienna o nazwie ``var`` to dwie różne zmienne. Wielkośc liter ma znaczenie.
+1. **Nazwy zmiennych są case-sensitive**. Czyli, zmienna o nazwie ``Var`` i zmienna o nazwie ``var`` to dwie różne zmienne. Wielkość liter ma znaczenie.
+
+### Terminologia tworzenia zmiennych
+
+Powyższy napis nazwałem prawidłowo, lecz potocznie, *stworzeniem* zmiennej. Tak na prawdę zachodzą tu dwie rzeczy.
+
+1. **Deklaracja zmiennej** - Deklaracja jest to wprowadzenie nowej nazwy do kodu. Mówiąc potocznie, mówimy kompilatorowi "Ej, patrz - masz tutaj nazwę `x` i będzie to zmienna typu `int`". W momencie deklaracji, kompilator wie że ta nazwa będzie gdzieś *zdefiniowana*.
+1. **Definicja zmiennej** - To właśnie ona *tworzy* nam daną zmienną. Definiujemy tą zmienną i od tego momentu ona fizycznie istnieje w pamięci, możemy jej normalnie używać.
+
+W większości przypadków będziemy się posługiwać terminam **definicji**, ponieważ łączy ona dwie powyższe czynności. Szczegółowe różnice dotyczące deklaracji i definicji opiszę *kiedyś*, ponieważ jest to wchodzenie w szczegóły języka, których przez większość czasu nie będziemy potrzebowali. Możesz potraktować to jako ciekawostkę.
