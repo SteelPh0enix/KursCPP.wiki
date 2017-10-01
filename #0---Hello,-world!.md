@@ -142,4 +142,4 @@ Natomiast, jeśli coś poszło nie tak, to…
 
 I tym miłym akcentem kończę tą część kursu.
 
-[_Następna część: Zmienne_](./#1---Zmienne.md)
+[__Następna część: Zmienne__](./%231---Zmienne)
