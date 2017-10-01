@@ -23,7 +23,7 @@ int main() {
 }
 ```
 
-Co się stanie kiedy go spróbujemy go skompilować? Otóż, `spróbujemy` to słowo klucz - kompilator powie nam, że nazwa `vector` jest dwuznaczna. Dlaczego? Dlatego, że dołączyliśmy do naszego kodu bibliotekę vector ze standardu, która zawiera klasę `std::vector`. Z racji, że `using namespace` wprowadza nam przestrzeń nazw `std` do przestrzeni globalnej, kompilator jest w stanie znaleźć nazwę `std::vector` jako `vector`. A my mamy strukturę `vector` w naszym kodzie. Kompilator nie wie którym `vector`em ma się posłużyć i wyrzuca błąd. Zaznaczę tutaj, że `std::vector` jest typem szablonowym, czyli prawidłowa deklaracja jego obiektu to na przykład `std::vector<int> vec;`, ale kompilator na tym etapie kompilacji olewa to czy jest to typ szablonowy, czy nie, widzi dwie takie same nazwy i dostaje lekkiego pierdolca.
+Co się stanie kiedy go spróbujemy go skompilować? Otóż, *spróbujemy* to słowo klucz - kompilator powie nam, że nazwa `vector` jest dwuznaczna. Dlaczego? Dlatego, że dołączyliśmy do naszego kodu bibliotekę vector ze standardu, która zawiera klasę `std::vector`. Z racji, że `using namespace` wprowadza nam przestrzeń nazw `std` do przestrzeni globalnej, kompilator jest w stanie znaleźć nazwę `std::vector` jako `vector`. A my mamy strukturę `vector` w naszym kodzie. Kompilator nie wie którym `vector`em ma się posłużyć i wyrzuca błąd. Zaznaczę tutaj, że `std::vector` jest typem szablonowym, czyli prawidłowa deklaracja jego obiektu to na przykład `std::vector<int> vec;`, ale kompilator na tym etapie kompilacji olewa to czy jest to typ szablonowy, czy nie, widzi dwie takie same nazwy i dostaje lekkiego pierdolca.
 
 ## Czytelność kodu
 
