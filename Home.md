@@ -1,7 +1,7 @@
 # Kurs C++
 
 Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne rozdziały mojego kursu, jak i również losowe artykuły na temat różnych aspektów tego języka oraz biblioteki standardowej, pisane w tak zwanym międzyczasie. Poniżej znajdziesz listę z rozdziałami kursu, oraz pojedynczymi artykułami. W [repozytorium](https://github.com/SteelPh0enix/KursCPP) znajdziesz kod do poszczególnych części kursu oraz artykułów.
-*Jeśli któraś część kursu nie ma wersji PDF lub linku, to znaczy że nie istnieje lub jest nieukończona.*
+*Jeśli dana część kursu nie istnieje w wersji PDF lub linku, to znaczy że jeszcze nie jest napisana, lub jest nieukończona.*
 *Poniższy spis treści może ulec zmianie.*
 
 ## Kurs języka C++ - podstawy
@@ -28,87 +28,99 @@ Część 9: Wskaźniki oraz referencje - Dłuższy rozdział, dotyczący wskaźn
 
 Część 10: Dynamiczne zarządanie pamięcią - Kontynuacja poprzedniego rozdziału, tym razem opis dynamicznego zarządzania pamięcią z użyciem operatorów `new`/`delete`, oraz niebezpieczeństwa z tym związane.
 
-## Biblioteka standardowa C++[†](#Adnotacje)
+## [Biblioteka standardowa C++](http://en.cppreference.com/w/cpp/header)[†](#adnotacje)
 
-### Łańcuchy znaków
+### [Łańcuchy znaków](http://en.cppreference.com/w/cpp/header/string)
 
-`std::string` - Typ łańcucha znaków typu `char`
+[`std::string`](http://en.cppreference.com/w/cpp/string/basic_string) - Typ łańcucha znaków typu `char`
 
-`std::to_string` - Funkcja konwertująca typ liczbowy na `std::string`
+[`std::to_string`](http://en.cppreference.com/w/cpp/string/basic_string/to_string) - Funkcja konwertująca typ liczbowy na `std::string`
 
-Konwersja `std::string` na typ liczbowy - Lista i opis funkcji przeznaczonych do konwersji z `std::string` do typu liczbowego
+[Konwersja `std::string` na typ liczbowy](http://en.cppreference.com/w/cpp/string/basic_string/stol) - Lista i opis funkcji przeznaczonych do konwersji z `std::string` do typu liczbowego
 
-### Strumienie
+### [Strumienie I/O](http://en.cppreference.com/w/cpp/io)
 
-`std::fstream` - Strumień I/O dla plików
+[`std::fstream`](http://en.cppreference.com/w/cpp/io/basic_fstream) - Strumień I/O dla plików
 
-`std::stringstream` - Strumień I/O dla `string`ów
+[`std::stringstream`](http://en.cppreference.com/w/cpp/io/basic_stringstream) - Strumień I/O dla `string`ów
 
-`std::iostream` - Bazowa klasa dla strumieni I/O
+[`std::iostream`](http://en.cppreference.com/w/cpp/io/basic_iostream) - Bazowa klasa dla strumieni I/O
 
-Manipulatory - Opis manipulatorów dla strumieni
+[Manipulatory](http://en.cppreference.com/w/cpp/io/manip) - Opis manipulatorów dla strumieni
 
-### Kontenery
+### [Kontenery](http://en.cppreference.com/w/cpp/container)
 
-`std::array` - Tablica statyczna
+[`std::array`](http://en.cppreference.com/w/cpp/container/array) - Tablica statyczna
 
-`std::vector` - Tablica dynamiczna
+[`std::vector`](http://en.cppreference.com/w/cpp/container/vector) - Tablica dynamiczna
 
-`std::deque` - Podwójnie zakończona kolejka
+[`std::deque`](http://en.cppreference.com/w/cpp/container/deque) - Podwójnie zakończona kolejka
 
-`std::forward_list` - Pojedynczo linkowana lista
+[`std::forward_list`](http://en.cppreference.com/w/cpp/container/forward_list) - Pojedynczo linkowana lista
 
-`std::list` - Linkowana lista
+[`std::list`](http://en.cppreference.com/w/cpp/container/list) - Linkowana lista
 
-`std::set`/`std::unordered_set` - Posortowany/nieposortowany zbiór unikalnych wartości
+[`std::set`](http://en.cppreference.com/w/cpp/container/set)/[`std::unordered_set`](http://en.cppreference.com/w/cpp/container/unordered_set) - Posortowany/nieposortowany zbiór unikalnych wartości
 
-`std::map`/`std::unordered_map` - Posortowany/nieposortowany zbiór elementów klucz-wartość z unikalnym kluczem
+[`std::map`](http://en.cppreference.com/w/cpp/container/map)/[`std::unordered_map`](http://en.cppreference.com/w/cpp/container/unordered_map) - Posortowany/nieposortowany zbiór elementów klucz-wartość z unikalnym kluczem
 
-`std::multiset`/`std::unordeded_set` - Posortowany/nieposortowany Zbiór wartości
+[`std::multiset`](http://en.cppreference.com/w/cpp/container/multiset)/[`std::unordeded_set`](http://en.cppreference.com/w/cpp/container/unordered_multiset) - Posortowany/nieposortowany Zbiór wartości
 
-`std::multimap`/`std::unordered_multimap` - Posortowany/nieposortowany zbiór elementów klucz-wartość
+[`std::multimap`](http://en.cppreference.com/w/cpp/container/multimap)/[`std::unordered_multimap`](http://en.cppreference.com/w/cpp/container/unordered_multimap) - Posortowany/nieposortowany zbiór elementów klucz-wartość
 
-`std::stack` - Adaptacja stosu
+[`std::stack`](http://en.cppreference.com/w/cpp/container/stack) - Adaptacja stosu
 
-`std::queue` - Adaptacja kolejki
+[`std::queue`](http://en.cppreference.com/w/cpp/container/queue) - Adaptacja kolejki
 
-`std::priority_queue` - Adaptacja priorytetowej kolejki
+[`std::priority_queue`](http://en.cppreference.com/w/cpp/container/priority_queue) - Adaptacja priorytetowej kolejki
 
-### Narzędzia
+### [Narzędzia](http://en.cppreference.com/w/cpp/utility)
 
-`std::initializer_list` - Lista inicjalizacyjna
+[`std::initializer_list`](http://en.cppreference.com/w/cpp/utility/initializer_list) - Lista inicjalizacyjna
 
-`std::tuple` - Krotka, zbiór wartości różnych typów
+[`std::tuple`](http://en.cppreference.com/w/cpp/utility/tuple) - Krotka, zbiór wartości różnych typów
 
-`std::swap` - Zamienia wartości dwóch obiektów
+[`std::pair`](http://en.cppreference.com/w/cpp/utility/pair) - Para wartości tego samego typu
 
-`std::move` - Uzyskuje prawostronną referencję
+[`std::swap`](http://en.cppreference.com/w/cpp/algorithm/swap) - Zamienia wartości dwóch obiektów
 
-`std::hash` - Funkcja hashująca
+[`std::move`](http://en.cppreference.com/w/cpp/utility/move) oraz prawostronne referencje - Uzyskuje prawostronną referencję
 
-### Dynamiczne zarządzanie pamięcią
+[`std::hash`](http://en.cppreference.com/w/cpp/utility/hash) - Funkcja hashująca
 
-`std::unique_ptr` - Smart pointer dla obiektu z pojedynczym właścicielem
+### [Dynamiczne zarządzanie pamięcią](http://en.cppreference.com/w/cpp/memory)
 
-`std::shared_ptr` - Smart pointer dla obiektu z wieloma właścicielami
+[`std::unique_ptr`](http://en.cppreference.com/w/cpp/memory/unique_ptr) - Smart pointer dla obiektu z pojedynczym właścicielem
 
-`std::weak_ptr` - Słaby wskaźnik do obiektu
+[`std::shared_ptr`](http://en.cppreference.com/w/cpp/memory/shared_ptr) - Smart pointer dla obiektu z wieloma właścicielami
 
-### Wyjątki
+[`std::weak_ptr`](http://en.cppreference.com/w/cpp/memory/weak_ptr) - Słaby wskaźnik do obiektu
 
-`std::exception` - Bazowa klasa dla wyjątku
+### [Wyjątki](http://en.cppreference.com/w/cpp/error)
 
-`std::terminate` - Funkcja wywoływana w momencie wystąpienia nieobsłużonego wyjątku, lub w celu zamknięcia programu
+[`std::exception`](http://en.cppreference.com/w/cpp/error/exception) - Bazowa klasa dla wyjątku
 
-### Zarządzanie czasem
+[`std::terminate`](http://en.cppreference.com/w/cpp/error/terminate) - Funkcja wywoływana w momencie wystąpienia nieobsłużonego wyjątku, lub w celu zamknięcia programu
 
-Biblioteka `<chrono>` - Biblioteka do obsługi czasu
+### [Zarządzanie czasem](http://en.cppreference.com/w/cpp/chrono)
 
-Biblioteka `<ctime>` - Biblioteka języka C do obsługi czasu
+[Biblioteka `<chrono>`](http://en.cppreference.com/w/cpp/header/chrono) - Biblioteka do obsługi czasu
 
-### Pseudolosowe liczby
+[Biblioteka `<ctime>`](http://en.cppreference.com/w/cpp/chrono/c) - Biblioteka języka C do obsługi czasu
 
-Biblioteka `<random>` - Generowanie liczb pseudolosowych
+### [Pseudolosowe liczby](http://en.cppreference.com/w/cpp/numeric/random)
+
+[Biblioteka `<random>`](http://en.cppreference.com/w/cpp/numeric/random) - Generowanie liczb pseudolosowych
+
+### [Współbieżność](http://en.cppreference.com/w/cpp/thread)
+
+[`std::thread`](http://en.cppreference.com/w/cpp/thread/thread) - Wątek
+
+[`std::sleep_for`](http://en.cppreference.com/w/cpp/thread/sleep_for) - Funkcja usypiająca wątek na dany okres
+
+[Mutexy](http://en.cppreference.com/w/cpp/thread/mutex) i [zamki](http://en.cppreference.com/w/cpp/thread/lock_guard) - Obiekty będące w stanie zabezpieczyć wątki przed wyścigiem do danych (*data race*)
+
+[Asynchroniczność](http://en.cppreference.com/w/cpp/thread/async) - Bezpieczniejsza alternatywa dla wątków
 
 ## Artykuły
 
