@@ -31,7 +31,7 @@ Powyższy napis nazwałem prawidłowo, lecz potocznie, *stworzeniem* zmiennej. T
 1. **Deklaracja zmiennej** - Deklaracja jest to wprowadzenie nowej nazwy do kodu. Mówiąc potocznie, mówimy kompilatorowi "Ej, patrz - masz tutaj nazwę `x` i będzie to zmienna typu `int`". W momencie deklaracji, kompilator wie że ta nazwa będzie *gdzieś* **zdefiniowana**.
 1. **Definicja zmiennej** - To właśnie ona *tworzy* nam daną zmienną. Definiujemy tą zmienną i od tego momentu ona fizycznie istnieje w pamięci, możemy jej normalnie używać.
 
-W większości przypadków będziemy się posługiwać terminam **definicji**, ponieważ łączy ona dwie powyższe czynności. Szczegółowe różnice dotyczące deklaracji i definicji opiszę *kiedyś*, ponieważ jest to wchodzenie w szczegóły języka, których przez większość czasu nie będziemy potrzebowali. Możesz potraktować to jako ciekawostkę.
+W większości przypadków będziemy się posługiwać terminem **definicja**, ponieważ łączy on dwie powyższe czynności. Szczegółowe różnice dotyczące deklaracji i definicji opiszę *kiedyś*, ponieważ jest to wchodzenie w szczegóły języka, których przez większość czasu nie będziemy potrzebowali. Możesz potraktować to jako ciekawostkę.
 
 ### Inicjalizacja, czyli co dalej
 
@@ -42,4 +42,5 @@ Inicjalizacja to, innymi słowy, przypisanie zmiennej jej pierwszej wartości. J
 1. **Bezpośrednia inicjalizacja**: `int x(10);`. W tym wypadku, inicjalizujemy zmienną bezpośrednio, za pomocą *konstruktora* typu. Na razie załóżmy że nie różni się ona od inicjalizacji kopiującej, ponieważ w praktyce zazwyczaj robi to samo.
 1. **Bezpośrednia inicjalizacja listą**: ``int x{10};``. Ta inicjalizacja również wykorzystuje konstruktor typu, tak jak bezpośrednia inicjalizacja, ale dodatkowo sprawdza również jawnie czy typ wartości, którą inicjalizujemy naszą zmienną, jest prawidłowy - w przeciwnym wypadku, spowoduje błąd kompilacji. Jest to dobra rzecz, ponieważ pozwala nam unikać dziwnych zachowań związanych z niejawnymi konwersjami typów, ale z drugiej strony czasami zmniejsza czytelność kodu - ponieważ musimy jawnie konwertować typy.
 
-*Notka: powyższe sposoby opisują konstruowanie typów prostych. W przypadku typów złożonych, takich jak klasy, inicjalizacja może być niekiedy nieco bardziej skomplikowana, co opiszę w kolejnych częściach. Na razie nie masz się czym przejmować :ok_hand: /play horn*
+*Notka: powyższe sposoby opisują konstruowanie typów prostych. W przypadku typów złożonych, takich jak klasy, inicjalizacja może być niekiedy nieco bardziej skomplikowana, co opiszę w kolejnych częściach. Na razie nie masz się czym przejmować :ok_hand:*
+
