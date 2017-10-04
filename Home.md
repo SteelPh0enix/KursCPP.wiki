@@ -10,7 +10,6 @@ Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne roz
 
 ## Artykuły
 
-[Dlaczego `using namespace` to zła praktyka?](./Dlaczego-using-namespace-jest-złe) [(PDF)](./pdf/Dlaczego `using namespace` jest złą praktyką.pdf)
+[Dlaczego `using namespace` to zła praktyka?](./Dlaczego-using-namespace-jest-złe) [(PDF)](./pdf/Dlaczego-`using namespace`-jest-złą-praktyką.pdf)
 
-$$ jak tam latex, zmalau urus? $$
-$$ f: A /rightarrow B $$
+$f: A \rightarrow B$
