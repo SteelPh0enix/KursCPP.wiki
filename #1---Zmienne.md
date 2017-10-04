@@ -35,7 +35,7 @@ W większości przypadków będziemy się posługiwać terminem **definicja**, p
 
 ### Inicjalizacja, czyli co dalej
 
-Zadajmy sobie pytanie - jaką wartość ma zmienna po jej stworzeniu? Odpowiedź brzmi - w przypadku zmiennych podstawowych typów, takich jak `int`, `char` albo `double` - w większości przypadków, nie wiemy. Bierze się to stąd, że taka zmienna nie ma z automatu przypisanej żadnej wartości - w procesie *definiowania* zmiennej, zostaje zarezerwowana pamięć dla niej, ale ta pamięć nie zostaje w żaden sposób nadpisana. To co tam było, nadal tam jest, a my nie jesteśmy w stanie przewidzieć jaka to będzie wartość. Jest to tak zwany **undefined behaviour**, jeden z przykrzejszych problemów z jakimi będzie dane się nam spotkać podczas programowania w C++ie. Jak ten problem rozwiązać? Poprzez *inicjalizację* zmiennej!
+Zadajmy sobie pytanie - jaką wartość ma zmienna po jej stworzeniu? Odpowiedź brzmi - w przypadku zmiennych podstawowych typów, takich jak `int`, `char` albo `double` - w większości przypadków, nie wiemy. Bierze się to stąd, że taka zmienna nie ma z automatu przypisanej żadnej wartości - w procesie *definiowania* zmiennej, zostaje zarezerwowana pamięć dla niej, ale ta pamięć nie zostaje w żaden sposób nadpisana. To co tam było, nadal tam jest, a my nie jesteśmy w stanie przewidzieć jaka to będzie wartość. Jest to tak zwany **undefined behaviour**, jeden z bardziej przykrych problemów z jakimi będzie dane się nam spotkać podczas programowania w C++ie. Jak ten problem rozwiązać? Poprzez *inicjalizację* zmiennej!
 
 Inicjalizacja to, innymi słowy, przypisanie zmiennej jej pierwszej wartości. Jak możemy zainicjalizować zmienną? Na trzy różne sposoby!
 1. **Przypisanie wartości**: `int x = 10;`. Jest to chyba najpopularniejsza metoda, a na pewno najbardziej *naturalna*. Zmienną możemy oczywiście inicjalizować nie tylko wartością liczbową, ale również wartością innej zmiennej (`int x = y;`) albo funkcji (`int x = pow(2, 4);`), lub też listą inicjalizacyjną (`int x = {10};`). Ten sposób inicjalizacji nazywany jest również *inicjalizacją kopiującą* (*copy-initialization*).
@@ -44,3 +44,12 @@ Inicjalizacja to, innymi słowy, przypisanie zmiennej jej pierwszej wartości. J
 
 *Notka: powyższe sposoby opisują konstruowanie typów prostych. W przypadku typów złożonych, takich jak klasy, inicjalizacja może być niekiedy nieco bardziej skomplikowana, co opiszę w kolejnych częściach. Na razie nie masz się czym przejmować :ok_hand:*
 
+Tak więc, warto zapamiętać sobie zasadę, że **każdą zmienną należy zainicjalizować przed jej pierwszycm użyciem**. Dzięki niej, unikniemy wielu trudno wykrywalnych błędów, które na pewno będą mogły się wkraść do naszego kodu. Przykładowo, ja zazwyczaj inicjalizuję zmienne w ten sposób:
+
+```cpp
+int x{};
+```
+
+## Używanie zmiennych
+
+Dużo teorii za nami, teraz czas na odrobinę praktyki. Przyjmijmy następujący kod:
