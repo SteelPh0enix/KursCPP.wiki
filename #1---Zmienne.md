@@ -32,3 +32,5 @@ Powyższy napis nazwałem prawidłowo, lecz potocznie, *stworzeniem* zmiennej. T
 1. **Definicja zmiennej** - To właśnie ona *tworzy* nam daną zmienną. Definiujemy tą zmienną i od tego momentu ona fizycznie istnieje w pamięci, możemy jej normalnie używać.
 
 W większości przypadków będziemy się posługiwać terminam **definicji**, ponieważ łączy ona dwie powyższe czynności. Szczegółowe różnice dotyczące deklaracji i definicji opiszę *kiedyś*, ponieważ jest to wchodzenie w szczegóły języka, których przez większość czasu nie będziemy potrzebowali. Możesz potraktować to jako ciekawostkę.
+
+*TA CZĘŚĆ JEST W FAZIE P O T Ę Ż N E G O DEVELOPINGU*
