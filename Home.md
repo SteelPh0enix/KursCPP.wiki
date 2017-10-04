@@ -6,7 +6,7 @@ Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne roz
 
 ## Kurs języka C++ - podstawy
 
-[Część 0: Hello, world!](./%230---Hello,-world!) [**(PDF)**](../blob/master/PDF/Kurs%20C%2B%2B%20%230%20-%20Hello%2C%20world!.pdf) - Opis języka C++ oraz prezentacja kilka środowisk programistycznych, których możesz używać do pisania kodu.
+[Część 0: Hello, world!](./%230---Hello,-world!) [**(PDF)**](../blob/master/PDF/Kurs%20C%2B%2B%20%230%20-%20Hello%2C%20world!.pdf) - Opis języka C++ oraz prezentacja kilku środowisk programistycznych, których możesz używać do pisania kodu.
 
 [Część 1: Zmienne](./%231---Zmienne) - Opis pojęcia zmiennej, oraz przykładowe zastosowania.
 
