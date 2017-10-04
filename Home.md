@@ -124,7 +124,11 @@ Część 10: Dynamiczne zarządanie pamięcią - Kontynuacja poprzedniego rozdzi
 
 ## Artykuły
 
-[Dlaczego `using namespace` to zła praktyka?](./Dlaczego-using-namespace-jest-złe) [**(PDF)**](../blob/master/PDF/Dlaczego%20%60using%20namespace%60%20jest%20złą%20praktyką.pdf)
+[Dlaczego `using namespace` to zła praktyka?](./Dlaczego-using-namespace-jest-złe) [**(PDF)**](../blob/master/PDF/Dlaczego%20%60using%20namespace%60%20jest%20złą%20praktyką.pdf) - Opis niebezpieczeństw związanych z nieświadomym używaniem `using namespace`, oraz alternatywy.
+
+O iteratorach i `range-based for` słów kilka - Korzyści płynące z używania standardowych kontenerów oraz iteratorów, oraz przykłady ich użycia
+
+Pisanie kodu bez IDE - Jak zacząć tworzenie programów w języku C++ z użyciem kompilatora GCC/MinGW używając jedynie edytora tekstu, terminala i opcjonalnie systemu budowania CMake.
 
 ## Adnotacje
 
