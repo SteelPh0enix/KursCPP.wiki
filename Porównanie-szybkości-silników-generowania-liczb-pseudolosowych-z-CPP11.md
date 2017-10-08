@@ -51,7 +51,7 @@ min + static_cast<double>(std::rand()) / static_cast<double>(RAND_MAX / (max - m
 
 Więcej na temat niewygodności i niebezpieczności ``std::rand`` można usłyszeć [tutaj](https://channel9.msdn.com/Events/GoingNative/2013/rand-Considered-Harmful).
 
-A z drugiej strony mamy do dyspozycji bibliotekę ``<random>`` i kilka różnych silników oraz dystrybucji do zabawy. Na przykład ``std::minstd_rand``, które jest prawie 2 razy szybsze od ``std::rand`` (ale nie jest bezpieczne!). Jeśli algorytm liniowego generatora z jakichś powodów nam nie pasuje, mamy do dyspozycji silnik ``std::mt19937`` oparty o algorytm Mersenne Twister, który dostarcza wysokiej jakości liczby pseudolosowe w dość szybkim czasie - jak widać, dla liczb 32-bitowych jest o 1/3 szybszy od ``std::rand`` (a o liczbach 64-bitowych nie ma co mówić, bo ``std::rand`` generuje zazwyczaj maksymalnie liczby 32-bitowe).
+A z drugiej strony mamy do dyspozycji bibliotekę ``<random>`` i kilka różnych silników oraz dystrybucji do zabawy. Na przykład ``std::minstd_rand``, który jest prawie 2 razy szybszy od ``std::rand`` (ale nie jest bezpieczny!). Jeśli algorytm liniowego generatora z jakichś powodów nam nie pasuje, mamy do dyspozycji silnik ``std::mt19937`` oparty o algorytm Mersenne Twister, który dostarcza wysokiej jakości liczby pseudolosowe w dość krótkim czasie - jak widać, dla liczb 32-bitowych jest o 1/3 szybszy od ``std::rand`` (a o liczbach 64-bitowych nie ma co mówić, bo ``std::rand`` generuje zazwyczaj maksymalnie liczby 32-bitowe).
 
 A jak się używa takiego silnika? Ano w ten sposób, na przykładzie ``std::mt19937`` i jednolitej dystrybucji liczb całkowitych z użyciem ``std::uniform_int_distribution``:
 
