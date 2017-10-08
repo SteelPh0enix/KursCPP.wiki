@@ -126,6 +126,8 @@ Część 10: Dynamiczne zarządanie pamięcią - Kontynuacja poprzedniego rozdzi
 
 [Dlaczego `using namespace` to zła praktyka?](./Dlaczego-using-namespace-jest-złe) [**(PDF)**](../blob/master/PDF/Dlaczego%20%60using%20namespace%60%20jest%20złą%20praktyką.pdf) - Opis niebezpieczeństw związanych z nieświadomym używaniem `using namespace`, oraz alternatywy.
 
+[Porównanie szybkości silników generowania liczb pseudolosowych z C++11](./Porównanie-szybkości-silników-generowania-liczb-pseudolosowych-z-CPP11) [**(PDF)**](../blob/master/PDF/Porównanie%20szybkości%20silników%20generowania%20liczb%20pseudolosowych%20z%20C%2B%2B11.pdf) - Benchmark silników generowania liczb pseudolosowych z biblioteki ``<random>``, porównanie ich ze starym ``std::rand`` i przykład użycia.
+
 O iteratorach i `range-based for` słów kilka - Korzyści płynące z używania standardowych kontenerów oraz iteratorów, oraz przykłady ich użycia
 
 Pisanie kodu bez IDE - Jak zacząć tworzenie programów w języku C++ z użyciem kompilatora GCC/MinGW używając jedynie edytora tekstu, terminala i opcjonalnie systemu budowania.
