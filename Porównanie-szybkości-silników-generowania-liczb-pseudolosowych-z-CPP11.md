@@ -4,7 +4,9 @@ Wiele osób nadal korzysta z przestarzałego ``std::rand`` do generowania liczb 
 
 Do testów wykorzystałem [biblioteki do mikrobenchmarków od Google](https://github.com/google/benchmark). Zrobiłem testy dla wszystkich dostępnych w STLu silników generowania liczb z użyciem jednolitej dystrybucji liczb całkowitych oraz rzeczywistych. Efekty przedstawiają sie następująco:
 
-```
+## Wyniki
+
+```text
 Run on (4 X 2394 MHz CPU s)
 10/08/17 19:42:52
 --------------------------------------------------------------------------------------------------
@@ -32,3 +34,46 @@ random_uniform_real_dist<std::ranlux24>/1234/12345678             238 ns        
 random_uniform_real_dist<std::ranlux48>/1234/12345678             541 ns        544 ns    1120000
 random_uniform_real_dist<std::knuth_b>/1234/12345678               49 ns         49 ns   11200000
 ```
+
+## Wnioski
+
+Generowanie liczb z użyciem starego ``std::rand`` wynosiło w każdym przypadku średnio 15ns. Nie jest to zły wynik pod względem szybkości, ale ta metoda losowania jest w tym momencie wysoce niewygodna i na dodatek nie jest bezpieczna (nie polecam używać ``std::rand`` do jakiejkolwiek kryptografii). Przykładem jest choćby to, w jaki sposób musiałem zaimplementować losowanie liczb w zakresie dla liczb całkowitych
+
+```cpp
+(std::rand() % (max - min + 1)) + min;
+```
+
+oraz rzeczywistych
+
+```cpp
+min + static_cast<double>(std::rand()) / static_cast<double>(RAND_MAX / (max - min));
+```
+
+Więcej na temat niewygodności i niebezpieczności ``std::rand`` można usłyszeć [tutaj](https://channel9.msdn.com/Events/GoingNative/2013/rand-Considered-Harmful).
+
+A z drugiej strony mamy do dyspozycji bibliotekę ``<random>`` i kilka różnych silników oraz dystrybucji do zabawy. Na przykład ``std::minstd_rand``, które jest prawie 2 razy szybsze od ``std::rand`` (ale nie jest bezpieczne!). Jeśli algorytm liniowego generatora z jakichś powodów nam nie pasuje, mamy do dyspozycji silnik ``std::mt19937`` oparty o algorytm Mersenne Twister, który dostarcza wysokiej jakości liczby pseudolosowe w dość szybkim czasie - jak widać, dla liczb 32-bitowych jest o 1/3 szybszy od ``std::rand`` (a o liczbach 64-bitowych nie ma co mówić, bo ``std::rand`` generuje zazwyczaj maksymalnie liczby 32-bitowe).
+
+A jak się używa takiego silnika? Ano w ten sposób, na przykładzie ``std::mt19937`` i jednolitej dystrybucji liczb całkowitych z użyciem ``std::uniform_int_distribution``:
+
+```cpp
+#include <iostream>
+#include <chrono>
+#include <random>
+
+int main() {
+    // Najpierw pobierzmy sobie jakiś seed, na przykład aktualny czas, z użyciem biblioteki <chrono>. Możemy też użyć std::random_device, ale na niektórych systemach zauważyłem że nie działa prawidłowo.
+    unsigned seed = static_cast<unsigned>(std::chrono::high_resolution_clock::now().time_since_epoch().count());
+
+    // Następnie, inicjalizujemy silnik
+    std::mt19937 engine(seed);
+    // Oraz nasz generator. W naszym przykładzie będziemy losować liczby z zakresu [1, 100]
+    std::uniform_int_distribution<int> gen(1, 100);
+
+    // I teraz możemy sobie coś wylosować
+    std::cout << "Wylosowalem " << gen(engine) << std::endl;
+}
+```
+
+Proste? Proste. Czytelne. Bezpieczniejsze i szybsze. Jedyne co może nas zniechęcić to to magiczne generowanie seeda - można tutaj użyć na przykład ``std::time(0)``, ale wolałem trzymać sie bibliotek C++owych.
+
+Projekt benchmarku dostępny jest [tutaj](https://github.com/SteelPh0enix/KursCPP/tree/master/RandomBenchmark). Przed użyciem należy pobrać i skompilować bibliotekę do benchmarków Google.
