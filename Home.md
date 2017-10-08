@@ -64,7 +64,7 @@ Część 10: Dynamiczne zarządanie pamięcią - Kontynuacja poprzedniego rozdzi
 
 [`std::map`](http://en.cppreference.com/w/cpp/container/map)/[`std::unordered_map`](http://en.cppreference.com/w/cpp/container/unordered_map) - Posortowany/nieposortowany zbiór elementów klucz-wartość z unikalnym kluczem
 
-[`std::multiset`](http://en.cppreference.com/w/cpp/container/multiset)/[`std::unordeded_multiset`](http://en.cppreference.com/w/cpp/container/unordered_multiset) - Posortowany/nieposortowany Zbiór wartości
+[`std::multiset`](http://en.cppreference.com/w/cpp/container/multiset)/[`std::unordeded_set`](http://en.cppreference.com/w/cpp/container/unordered_multiset) - Posortowany/nieposortowany Zbiór wartości
 
 [`std::multimap`](http://en.cppreference.com/w/cpp/container/multimap)/[`std::unordered_multimap`](http://en.cppreference.com/w/cpp/container/unordered_multimap) - Posortowany/nieposortowany zbiór elementów klucz-wartość
 
@@ -128,7 +128,7 @@ Część 10: Dynamiczne zarządanie pamięcią - Kontynuacja poprzedniego rozdzi
 
 O iteratorach i `range-based for` słów kilka - Korzyści płynące z używania standardowych kontenerów oraz iteratorów, oraz przykłady ich użycia
 
-Pisanie kodu bez IDE - Jak zacząć tworzenie programów w języku C++ z użyciem kompilatora GCC/MinGW używając jedynie edytora tekstu, terminala i opcjonalnie systemu budowania CMake.
+Pisanie kodu bez IDE - Jak zacząć tworzenie programów w języku C++ z użyciem kompilatora GCC/MinGW używając jedynie edytora tekstu, terminala i opcjonalnie systemu budowania.
 
 ## Adnotacje
 
