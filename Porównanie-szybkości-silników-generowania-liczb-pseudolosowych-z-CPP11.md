@@ -43,7 +43,7 @@ Generowanie liczb z użyciem starego ``std::rand`` wynosiło w każdym przypadku
 (std::rand() % (max - min + 1)) + min;
 ```
 
-oraz rzeczywistych
+oraz rzeczywistych (i nie ręczę za to, że działa poprawnie - [to copy&paste ze stacka](https://stackoverflow.com/a/686373))
 
 ```cpp
 min + static_cast<double>(std::rand()) / static_cast<double>(RAND_MAX / (max - min));
