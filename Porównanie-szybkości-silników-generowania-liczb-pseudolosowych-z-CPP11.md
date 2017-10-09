@@ -61,7 +61,8 @@ A jak się używa takiego silnika? Ano w ten sposób, na przykładzie ``std::mt1
 #include <random>
 
 int main() {
-    // Najpierw pobierzmy sobie jakiś seed, na przykład aktualny czas, z użyciem biblioteki <chrono>. Możemy też użyć std::random_device, ale na niektórych systemach zauważyłem że nie działa prawidłowo.
+    // Najpierw pobierzmy sobie jakiś seed, na przykład aktualny czas, z użyciem biblioteki <chrono>.
+    // Możemy też użyć std::random_device, ale na niektórych systemach zauważyłem że nie działa prawidłowo.
     unsigned seed = static_cast<unsigned>(std::chrono::high_resolution_clock::now().time_since_epoch().count());
 
     // Następnie, inicjalizujemy silnik
