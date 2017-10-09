@@ -1,7 +1,7 @@
 # Kurs C++
 
 Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne rozdziały mojego kursu, jak i również losowe artykuły na temat różnych aspektów tego języka oraz biblioteki standardowej, pisane w tak zwanym międzyczasie. Poniżej znajdziesz listę z rozdziałami kursu, oraz pojedynczymi artykułami. W [repozytorium](https://github.com/SteelPh0enix/KursCPP) znajdziesz kod do poszczególnych części kursu oraz artykułów.
-*Jeśli dana część kursu nie istnieje w wersji PDF lub linku, to znaczy że jeszcze nie jest napisana, lub jest nieukończona.*
+*Jeśli dana część kursu nie istnieje w wersji PDF lub nie ma do niej linku, to znaczy że jeszcze nie jest napisana, lub jest nieukończona.*
 *Poniższy spis treści może ulec zmianie.*
 
 ## Kurs języka C++ - podstawy
