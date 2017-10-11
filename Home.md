@@ -10,7 +10,7 @@ Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne roz
 
 [Część 1: Zmienne](./%231---Zmienne) [**(PDF)**](../blob/master/PDF/Kurs%20C%2B%2B%20%231%20-%20Zmienne.pdf)- Opis pojęcia zmiennej, oraz przykładowe zastosowania.
 
-Część 2: Podstawowe typy - Lista podstawowych typów, jakie oferuje standard języka.
+[Część 2: Podstawowe typy](./%232---Podstawowe-typy) - Lista podstawowych typów, jakie oferuje standard języka.
 
 Część 3: Operatory arytmetyczne - Lista operatorów arytmetycznych, wraz z przykładami ich użycia
 
