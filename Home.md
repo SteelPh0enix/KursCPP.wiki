@@ -6,27 +6,61 @@ Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne roz
 
 ## Kurs języka C++ - podstawy
 
+Poniższe rozdziały dotyczą absolutnych podstaw języka - składni, podstawowych wyrażeń i narzędzi.
+
 [Część 0: Hello, world!](./%230---Hello,-world!) [**(PDF)**](../blob/master/PDF/Kurs%20C%2B%2B%20%230%20-%20Hello%2C%20world!.pdf) - Opis języka C++ oraz prezentacja kilku środowisk programistycznych, których możesz używać do pisania kodu.
 
 [Część 1: Zmienne](./%231---Zmienne) [**(PDF)**](../blob/master/PDF/Kurs%20C%2B%2B%20%231%20-%20Zmienne.pdf)- Opis pojęcia zmiennej, oraz przykładowe zastosowania.
 
 [Część 2: Podstawowe typy](./%232---Podstawowe-typy) - Lista podstawowych typów, jakie oferuje standard języka.
 
-Część 3: Operatory arytmetyczne - Lista operatorów arytmetycznych, wraz z przykładami ich użycia
+Część 3: Operatory - Lista operatorów arytmetycznych oraz logicznych, wraz z przykładami ich użycia
 
-Część 4: Operatory logiczne - Lista operatorów logicznych, wraz z przykładami ich użycia
+Część 4: Instrukcje warunkowe - Opis instrukcji warunkowych `if` oraz `switch`.
 
-Część 5: Instrukcje warunkowe - Opis instrukcji warunkowych `if` oraz `switch`.
+Część 5: Pętle - Opis podstawowych pętli: `while`, `do` i `for`.
 
-Część 6: Pętle - Opis podstawowych pętli: `while`, `do` i `for`.
+Część 6: Funkcje - Podstawowe informacje na temat funkcji, oraz przykłady ich zastosowania
 
-Część 7: Funkcje - Podstawowe informacje na temat funkcji, oraz przykłady ich zastosowania
+Część 7: Tablice - O tym co to są tablice oraz jak się ich używa.
 
-Część 8: Tablice statyczne - Informacje na temat statycznych tablic w języku C++.
+Część 8: Referencje - Czyli dość prosta droga do optymalizacji kodu
 
-Część 9: Wskaźniki oraz referencje - Dłuższy rozdział, dotyczący wskaźników oraz referencji. Wyjaśnienie ich działania, przykładowe wykorzystanie oraz wady i zalety ich używania.
+Część 9: Łańcuchy znaków - ``std::string`` - Bezbolesna obsługa tekstu
 
-Część 10: Dynamiczne zarządanie pamięcią - Kontynuacja poprzedniego rozdziału, tym razem opis dynamicznego zarządzania pamięcią z użyciem operatorów `new`/`delete`, oraz niebezpieczeństwa z tym związane.
+Część 10: Enumeracje - Proste narzędzie do wyliczania i nie tylko
+
+Część 11: Rzutowania - Czyli jak zamieniać jeden typ, na drugi
+
+Część 12: ``const`` - Bezpieczeństwo i szybkość w jednym
+
+Podsumowanie I - Kalkulator - wykorzystując poznane do tej pory elementy języka, stworzymy kalkulator
+
+Podsumowanie II - Kółko i krzyżyk - wykorzystując poznane elementy języka, napiszemy proste kółko i krzyżyk w konsoli
+
+## Kurs języka C++ - poziom drugi
+
+W tej części opiszę więcej narzędzi udostępnianych przez bibliotekę standardową, oraz nieco bardziej zaawansowane aspekty języka - między innymi podstawy OOP oraz szablonów
+
+Część 13: Wyjątki - O obsłudze błędów słów kilka
+
+Część 14: Struktury i klasy - Podstawy - Wprowadzenie do obiektowej zabawy
+
+Część 15: Struktury i klasy - Dziedziczenie i wirtualność - Czyli o interfejsach oraz dziedziczeniu.
+
+Część 16: Struktury i klasy - Przeładowywanie operatorów - Jak sprawić, żeby nasz typ zachowywał się jak typ
+
+Część 17: Szablony - podstawy -  Potężne narzędzie zwiększające elastyczność
+
+Część 18: Lambdy - Takie funkcje, tylko bez nazwy.
+
+Część 19: Dynamiczne zarządzanie pamięcią - new/delete i raw pointery - Jak pisać kod, żeby strzelić sobie w kolano
+
+Część 20: Dynamiczne zarządzanie pamięcią - smart pointery i RAII - Jak pisać kod, żeby nie strzelić sobie w kolano
+
+Część 21: Struktury i klasy - Specjalne konstruktory oraz zasada trzech/pięciu - Czyli o tworzeniu wydajnych, bezpiecznych i działających poprawnie klas
+
+Podsumowanie III - Swój własny vector - Wykorzystując poznane elementy języka, napiszemy własną, podstawową implementację tablicy dynamicznej
 
 ## [Biblioteka standardowa C++](http://en.cppreference.com/w/cpp/header)[†](#adnotacje)
 
@@ -134,4 +168,4 @@ Pisanie kodu bez IDE - Jak zacząć tworzenie programów w języku C++ z użycie
 
 ## Adnotacje
 
-† Akapit to lista - artykuły na temat poszczególnych jej elementów mogą się pojawić, ale raczej "na żądanie", lub jeśli będzie taka potrzeba. Domyślnie, linki będą prowadzić do zewnętrznego serwisu (na przykład referencji języka). Jeśli pojawi się wersja PDF, to znaczy że dany artykuł istnieje na tej wiki. Kolejność jest czysto losowa. Lista może być niepełna (np. może zawierać tylko część funkcji z danej biblioteki, ze względu na to że nie jestem jeszcze w stanie potencjalnie opisać ich wszystkich)
+† Poniższy spis przedstawia listę najbardziej użytecznych rzeczy ze standardu języka. Linki prowadzą na zewnętrzny serwis [cppreference.com](http://en.cppreference.com/).

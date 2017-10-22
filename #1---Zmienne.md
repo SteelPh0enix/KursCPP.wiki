@@ -92,4 +92,4 @@ Natomiast manipulator jest to specjalna funkcja, którą można umieścić w str
 
 Oczywiście zmiennych możemy wykorzystywać na wiele innych sposobów, niż zwykły odczyt wartości z wejścia i wypisanie go. Ich możliwości będę pokazywał stopniowo. Zacznę od typów, jakie istnieją w języku C++, które opiszę w następnej części kursu.
 
-[Następna część - Podstawowe typy](./%232---Podstawowe-typy)
+[**Następna część - Podstawowe typy**](./%232---Podstawowe-typy)
