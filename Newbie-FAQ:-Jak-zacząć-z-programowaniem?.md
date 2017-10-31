@@ -1,0 +1,1 @@
+Często słyszę takie pytania od różnych osób, z różnych miejsc
