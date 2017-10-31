@@ -14,7 +14,7 @@ Poniższe rozdziały dotyczą absolutnych podstaw języka - składni, podstawowy
 
 [Część 2: Podstawowe typy](./%232---Podstawowe-typy) [**(PDF)**](../blob/master/PDF/Kurs%20C%2B%2B%20%232%20-%20Podstawowe%20typy.pdf) - Lista podstawowych typów, jakie oferuje standard języka.
 
-Część 3: Operatory - Lista operatorów arytmetycznych oraz logicznych, wraz z przykładami ich użycia
+[Część 3: Operatory](./%233---Operatory) - Lista operatorów arytmetycznych oraz logicznych, wraz z przykładami ich użycia
 
 Część 4: Instrukcje warunkowe - Opis instrukcji warunkowych `if` oraz `switch`.
 
@@ -168,4 +168,4 @@ Pisanie kodu bez IDE - Jak zacząć tworzenie programów w języku C++ z użycie
 
 ## Adnotacje
 
-† Poniższy spis przedstawia listę najbardziej użytecznych rzeczy ze standardu języka. Linki prowadzą na zewnętrzny serwis [cppreference.com](http://en.cppreference.com/).
+† Poniższy spis przedstawia listę najbardziej użytecznych (według mnie) rzeczy ze standardu języka. Linki prowadzą na zewnętrzny serwis [cppreference.com](http://en.cppreference.com/), który jest chyba najsensowniejszą referencją języka C++ dostępną online.
