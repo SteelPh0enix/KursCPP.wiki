@@ -62,3 +62,47 @@ Po tej operacji wartość zmiennej ``x`` będzie wynosić ``11100000``, poniewa�
 
 Operatory logiczne działają na wartościach typu ``bool``, nie - tak jak operatory arytmetyczne - bezpośrednio na wartościach liczbowych.
 Tutaj warto zaznaczyć zasady konwersji wartości liczbowych na wartości logiczne w języku C++. **Jeśli wartość liczbowa wynosi 0 - jest traktowana jak wartość fałszywa (``false``). W każdym innym wypadku, jest traktowana jako wartość prawdziwa (``true``).**
+
+Operatory logiczne dostępne w języku C++ działają tak samo, jak operatory które znamy z matematyki
+
+- ``==`` - operator równości (**nie mylić z operatorem przypisania!**)
+- ``!=`` - operator nierówności
+- ``>`` - operator "większe niż"
+- ``>=`` - operator "większe lub równe"
+- ``<`` - operator "mniejsze niż"
+- ``<=`` - operator "mniejsze lub równe
+- ``!`` - operator negacji
+- ``&&`` - operator AND
+- ``||`` - operator OR
+
+Używa się ich analogicznie jak każdych innych operatorów, z tą różnicą że użycie takiego operatora zwraca wartość typu ``bool``. Czyli:
+
+```cpp
+bool x = (2 == 2); // x będzie równe true
+bool y = (3 > 5); // y będzie równe false
+bool z = !y; // z będzie równe true
+bool a = (y || z); // a będzie równe true
+bool b = (x && y); // b będzie równe false
+```
+
+Zwróć uwagę na szczególną różnicę między operatorem ``=`` i ``==``.
+Operator ``=`` przypisuje wartość. Operator ``==`` porównuje ją. Użycie złego operatora w złym miejscu spowoduje (niekiedy ciężkiego do złapania) buga w programie.
+
+Oprócz tego, operatory logicznej negacji, AND i OR różnią się od operatorów arytmetycznej negacji, AND i OR.
+Operatory logiczne, tak jak już wcześniej powiedziałem, operują na wartości po jej konwersji na wartość typu ``bool``.
+Przedstawię tą różnicę na poniższym przykładzie:
+
+```cpp
+int x = 0, y = 12;
+int a = (x || y);
+int b = (x | y);
+```
+
+Jaką wartość mają zmienne ``a`` i ``b``? Zmienna ``a`` ma wartość 1, zmienna ``b`` ma wartość 12. Dlaczego?
+Wartość zmiennej ``a`` to logiczne OR między wartością zmiennej ``x`` i ``y``. Logiczne OR zwraca ``true`` jeśli chociaż jeden z argumentów ma wartość ``true``. W tym wypadku, ``x`` ma wartość ``false`` (bo jest 0), a ``y`` ma wartość ``true`` (bo nie jest 0). Dlatego ``x || y`` zwróci wartość ``true``, która zostanie przekonwertowana do ``1``, ponieważ ``a`` jest typu ``int``.
+
+Natomiast arytmetyczne OR wykona tą samą operację, tylko że na każdym bicie po kolei. Z racji że ``x`` to bitowo same zera, to wartość ``x | y`` będzie wynosić ``y`` (możesz sobie to rozpisać, jeśli nie jesteś pewny dlaczego tak wyszło - albo użyć kalkulatora z funkcjami logicznymi)
+
+Dodam jeszcze, że logiczne AND działa w ten sposób, że zwraca ``true`` wtedy i tylko wtedy, kiedy oba argumenty mają wartość ``true``.
+
+I to tyle w kwestii operatorów. Wracaj do tego rozdziału, jeśli będziesz miał wątpliwości.
