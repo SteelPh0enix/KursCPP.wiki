@@ -1,7 +1,7 @@
 # Kurs C++
 
 Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne rozdziały mojego kursu, jak i również losowe artykuły na temat różnych aspektów tego języka oraz biblioteki standardowej, pisane w tak zwanym międzyczasie. Poniżej znajdziesz listę z rozdziałami kursu, oraz pojedynczymi artykułami. W [repozytorium](https://github.com/SteelPh0enix/KursCPP) znajdziesz kod do poszczególnych części kursu oraz artykułów.
-*Jeśli dana część kursu nie istnieje w wersji PDF lub nie ma do niej linku, to znaczy że jeszcze nie jest napisana, lub jest nieukończona.*
+*Jeśli do danej części kursu nie ma linku, to znaczy że jeszcze nie jest napisana.*
 *Poniższy spis treści może ulec zmianie.*
 
 ## Kurs języka C++ - podstawy
@@ -158,9 +158,9 @@ Podsumowanie III - Swój własny vector - Wykorzystując poznane elementy język
 
 ## Artykuły
 
-[Dlaczego `using namespace` to zła praktyka?](./Dlaczego-using-namespace-jest-złe) [**(PDF)**](../blob/master/PDF/Dlaczego%20%60using%20namespace%60%20jest%20złą%20praktyką.pdf) - Opis niebezpieczeństw związanych z nieświadomym używaniem `using namespace`, oraz alternatywy.
+[Dlaczego `using namespace` to zła praktyka?](./Dlaczego-using-namespace-jest-złe) - Opis niebezpieczeństw związanych z nieświadomym używaniem `using namespace`, oraz alternatywy.
 
-[Porównanie szybkości silników generowania liczb pseudolosowych z C++11](./Porównanie-szybkości-silników-generowania-liczb-pseudolosowych-z-CPP11) [**(PDF)**](../blob/master/PDF/Porównanie%20szybkości%20silników%20generowania%20liczb%20pseudolosowych%20z%20C%2B%2B11.pdf) - Benchmark silników generowania liczb pseudolosowych z biblioteki ``<random>``, porównanie ich ze starym ``std::rand`` i przykład użycia.
+[Porównanie szybkości silników generowania liczb pseudolosowych z C++11](./Porównanie-szybkości-silników-generowania-liczb-pseudolosowych-z-CPP11) - Benchmark silników generowania liczb pseudolosowych z biblioteki ``<random>``, porównanie ich ze starym ``std::rand`` i przykład użycia.
 
 O iteratorach i `range-based for` słów kilka - Korzyści płynące z używania standardowych kontenerów oraz iteratorów, oraz przykłady ich użycia
 
