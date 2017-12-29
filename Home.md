@@ -16,7 +16,7 @@ Poniższe rozdziały dotyczą absolutnych podstaw języka - składni, podstawowy
 
 [Część 3: Operatory](./%233---Operatory) - Lista operatorów arytmetycznych oraz logicznych, wraz z przykładami ich użycia
 
-Część 4: Instrukcje warunkowe - Opis instrukcji warunkowych `if` oraz `switch`.
+[Część 4: Instrukcje warunkowe](./%234---Instrukcje-warunkowe) - Opis instrukcji warunkowych `if` oraz `switch`.
 
 Część 5: Pętle - Opis podstawowych pętli: `while`, `do` i `for`.
 

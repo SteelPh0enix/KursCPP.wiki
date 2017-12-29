@@ -224,6 +224,21 @@ switch (x) {
 }
 ```
 
+I jeszcze jedna rzecz na koniec - możemy tworzyć zakresy dla case'ów switcha. Może się to okazać przydatne, jeśli będziemy chcieli stworzyc jakieś zmienne lokalne dla danego przypadku.
+
+```cpp
+char x = 'q';
+switch (x) {
+    case 'q': {
+        int a, b; // Tworzymy sobie tutaj jakieś zmienne
+        break;
+    }
+    // Od tego momentu te zmienne już nie istnieją - są lokalne dla `case 'q'`.
+    case 'w':
+        // ...
+        break;
+}
+
 ### Kiedy używać instrukcji `switch`
 
 - Kiedy mamy do sprawdzenia kilka różnych, konkretnych wartości prostego typu
@@ -258,3 +273,14 @@ Oczywiście, możemy to stosować gdziekolwiek, nie tylko do ustawiania wartośc
 ## Podsumowanie
 
 Mimo że C++ oferuje nam jedynie dwie instrukcje warunkowe, to jest to wystarczająco dużo żeby móc napisać wszystko co chcemy. Następny rozdział będzie przeznaczony pętlom `do`, `while` oraz `for`.
+
+### Ćwiczenia
+
+1. Stwórz program który będzie wypisywał jaką mamy porę dnia po wpisaniu godziny. Załóż, że między 21 a 6 jest noc, między 6 a 11 jest poranek, między 11 a 13 jest południe, między 14 a 17 jest popołudnie a między 17 a 21 jest wieczór.
+1. Analogicznie do poprzedniego zadania, stwórz program który będzie wypisywał porę roku po wpisaniu numeru miesiąca.
+1. Zakładając że stworzyłeś dwa poprzednie programy używając instrukcji `if`, przepisz je teraz na `switch`e. W przeciwnym wypadku, zrób na odwrót.
+1. Stwórz program z menu, który na podstawie wybranego znaku (lub cyfry, ale sugeruję spróbować zrobić to na znaku) będzie miał opcje wyświetlania wymyślonego przez ciebie tekstu, wyświetlenia autora, dodania dwóch liczb oraz będzie kończył swoje działanie jeśli nie została wybrana żadna z poprzednich opcji.
+1. Stwórz program który wyświetli wiek użytkownika po wpisaniu przez niego daty urodzenia. Dane mają być wprowadzanie w formie `DD MM RRRR` gdzie `DD` to dzień, `MM` to miesiąc a `RRRR` to rok, na przykład `01 02 1993` lub `2 3 2003`. Podstawowa funkcjonalność to wyświetlenie lat, dodatkowo warto obliczyć i wypisać ilość miesięcy oraz dni. *Dzisiejszą datę wprowadź z klawiatury, na tym poziomie nie będziemy się zagłębiać w funkcje do obsługi czasu*
+
+- *Protip: Zajrzyj do poprzednich rozdziałów w razie wątpliwości*
+- *Rozwiązania do powyższych ćwiczeń znajdziesz tutaj* (in work)

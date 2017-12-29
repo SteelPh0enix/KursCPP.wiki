@@ -90,6 +90,112 @@ Natomiast manipulator jest to specjalna funkcja, którą można umieścić w str
 
 ``std::cin`` i ``std::cout`` to obiekty standardowego wejścia i wyjścia. Pozwalają one na interakcję programu z terminalem, tak jak to wyżej zademonstrowałem. Będziesz ich bardzo często używać podczas nauki języka.
 
-Oczywiście zmiennych możemy wykorzystywać na wiele innych sposobów, niż zwykły odczyt wartości z wejścia i wypisanie go. Ich możliwości będę pokazywał stopniowo. Zacznę od typów, jakie istnieją w języku C++, które opiszę w następnej części kursu.
+## Stałe
 
+Jeśli mamy zmienne, to mamy również stałe. Stałe, naprościej mówiąc, są zmiennymi które się nie zmieniają. Stałą może w naszym programie być na przykład liczba π lub e, albo dowolna inna stała matematyczna, lub jakieś stałe z wartościami konfiguracyjnymi programu. Mamy dwa sposoby na tworzenie stałych w programie - używając specyfikatora `const` lub `constexpr`.
+
+### `const`
+
+Specyfikator `const` (od angielskiego *constant*) mówi, że wartość danej zmiennej ma być stała. Z tego też powodu, musimy przypisać wartość od razu przy stworzeniu takiej zmiennej.
+
+```cpp
+const int x; // To zwróci nam błąd o niezainicjalizowanej stałej
+const int y{10}; // To jest okej
+```
+
+Stałe mogą się pojawić praktycznie wszędzie, używanie ich bezpośrednio jako stałych wartości - tak jak to pokazałem wyżej - to tylko ułamek ich zastosowań. Używanie ich jest wskazane, jeśli jest możliwe, ponieważ im więcej mamy stałych, tym mniej mamy zmiennych - a im mniej zmiennych, tym łatwiej zarządzać kodem (mniejsze ryzyko przypadkowego nadpisania sobie wartości zmiennej, której nie chcemy zmieniać na przykład) i tym lepiej może on zostać zoptymalizowany przez kompilator.
+
+Więcej przykładów używania specyfikatora `const` pojawi się w kolejnych rozdziałach (między innymi w roździale o funkcjach). Będę pokazywać jak pisać bezpieczny i optymalny kod z użyciem tego magicznego słówka.
+
+### `constexpr` (od C++11)
+
+`constexpr` (od *constant expression*) różni się trochę od `const` zarówno działaniem i przypadkami użycia. Konkretne działanie tego specyfikatora jest takie, że wszystko co jest nim oznaczone musi być możliwe do obliczenia lub użycia podczas kompilacji. Innymi słowy, to co umieścimy w stałej `constexpr` musi być możliwe do ogarnięcia przez kompilator w czasie kompilacji. Dlatego nie możemy używać tego zamiennie z `const`, ale daje nam to ciekawe możliwości optymalizacji kodu, ze względu na to że wszystko co jest *constant expression* (stałym wyrażeniem) zostaje zazwyczaj wykonane/obliczone przy kompilacji, a wynik działania takiego wyrażenia lub wartość takiej stałej jest typowo wklejany bezpośrednio do kodu w którym tego używamy.
+
+Stałe z takim specyfikatorem muszą mieć typ prosty - takimi typami są wszystkie typy wbudowane (`int`, `bool`, `char` itp.), wskaźniki, referencje, oraz niektóre typy z biblioteki standardowej (na ten moment wiem że `std::array`, o którym będę mówił w rozdziale o tablicach, jest takim typem). Takimi typami **nie są** na przykład `std::string` oraz `std::vector`.
+
+Jest jeszcze jedna własność `constexpr` która wynika z jego natury, mianowicie - musimy dodać specyfikator `static` do stałej `constexpr` jeśli chcemy takową mieć w klasie lub strukturze, ale o tym powiem dokładniej w rozdziale im przeznaczonym.
+
+Jeśli chodzi o deklarację takiej stałej, to tak samo jak przy `const` - musi być od razu inicjalizowana
+
+```cpp
+constexpr int x{10};
+```
+
+## Czas życia zmiennych
+
+Czas życia danych to dość ważna kwestia, szczególnie w języku C++, więc będę ten temat poruszał kilkukrotnie i do niego wracał. Otóż, czas życia zmiennej zależy  między innymi od *zakresu* w jakim ją stworzyliśmy, oraz specyfikatora czasu życia. W języku C++ zakresy są oznaczane klamrami `{}`.
+
+### Zmienne globalne
+
+Weźmy przykładowy kod:
+
+```cpp
+int x;
+
+int main() {
+  // Zrób coś, wywołaj jakąś funkcję, policz jakieś rzeczy
+}
+```
+
+W powyższym kodzie, zmienna ``x`` jest globalna. Jest stworzona w zakresie *globalnym*, czyli poza wszelkimi zakresami i klamrami. Będzie ona *żyć* (istnieć) przez cały okres działania programu.
+I tutaj z góry zaznaczam - jeśli nie mamy przymusu tworzenia i używania takich zmiennych, to nie róbmy tego. Jest to nie tylko marnowanie zasobów (co prawda na znikomą skalę w tym przypadku, bo jedna zmienna nie zrobi nam w tej chwili żadnej różnicy), ale również często wprowadzanie sobie zamieszania do kodu. Konkretniej, wyobraźmy sobie że chcemy z kilku miejsc odwołać się do takiej zmiennej i korzystać z tego co w niej mamy. Jeśli jest to stała, to nie będzie nam to sprawiać takiego problemu - stałe globalne są rozsądne, bo zazwyczaj są optymalizowane przez kompilator. Natomiast, mając do czynienia ze zmienną, musimy pilnować tak zwanych *wyścigów do danych* (jeśli piszemy wielowątkowo), lub pilnować żeby wartość tej zmiennej była prawidłowa (jak przypadkiem w pewnym momencie ją sobie zmodyfikujemy to może z tego wyniknąć błąd działania programu). I oczywiście, oprócz tego, musimy pilnować żeby nie wykorzystać zmiennej o tej nazwie przez przypadek po raz drugi, bo jest dostępna w każdej funkcji w naszym pliku.
+Generalnie, starajmy się trzymać zmienne w miarę lokalnie. Jest to na pewno lepsza praktyka niż globalizacja.
+
+### Zmienne lokalne
+
+Skoro mamy zmienne globalne, to mamy też zmienne lokalne. Zmienne lokalne istnieją w jakichś zakresach określanych przez klamry (mała uwaga: przestrzenie nazw nie do końca aplikują się do tej zasady, na razie się tym nie przejmuj). Istnieją od momentu ich stworzenia, do napotkania klamry zamykające w której zostały stworzone. Istnieją one również w zakresach zagnieżdżonych w tym, w które zostały stworzone. Na przykład:
+
+```cpp
+int main() {
+  y = 10; // Błąd: zmienna y nie istnieje
+  int x; // Tworzymy zmienną x
+  int y; // Tworzymy zmienną y
+
+  x = 12; // OK: zmienna x istnieje
+  { // Tworzymy jakiś zakres zagnieżdżony
+    y = 10; // OK: zmienna y istnieje
+    int z = 4; // Tworzymy zmienną z
+  }
+
+  z = 12; // Błąd: zmienna z już nie istnieje
+  // x jest równe 12 a y jest równe 10 w tej chwili
+}
+
+// Tutaj nie istnieje już żadna ze zmiennych
+```
+
+Takie zakresy tworzymy typowo przy używaniu funkcji, pętli, instrukcji warunkowych, klas, praktycznie wszędzie i ciągle. Możemy nie widzieć ich na pierwszy rzut oka, ale warto pamiętać o tym kiedy takie zmienne istnieją.
+
+### Zmienne statyczne
+
+Mamy jeszcze jeden specyfikator czasu życia, `static`. Na razie, do momentu w którym nie zaczniemy się zajmować programowaniem obiektowym, raczej się nie przyda - więc traktuj to jako ciekawostkę, lub pomiń, bo użyję tu rzeczy których jeszcze nie opisywałem. Zmienne statyczne istnieją, podobnie jak zmienne globalne, przez cały okres działania programu. Różnią się one od zmiennych globalnych między innymi tym, że są lokalne w danej jednostce translacji (uogólniając, pliku z kodem), czyli - przykładowo - nie powodują kolizji nazw, jeśli mamy dwie zmienne statyczne nazwane tak samo w dwóch plikach, a potem je zlinkujemy ze sobą.
+Dodatkowo, istnieje tylko jeden egzemplarz zmiennej statycznej. Nawet jeśli zmienna statyczna istnieje lokalnie, na przykład w jakiejś funkcji, to przy jej kolejnym wywołaniu będzie miała wartość z poprzedniego wywołania. Na przykład:
+
+```cpp
+#include <iostream>
+
+void f(int arg) {
+  static int X{10};
+  if (arg > 10) {
+    X = arg;
+  }
+  std::cout << X << ' ';
+}
+
+int main() {
+  f(4);
+  f(12);
+  f(5);
+  f(16);
+  f(0);
+}
+```
+
+Powyższy kod wypisze nam `10 12 12 16 16`, ponieważ zmienna `X` jest statyczna, czyli mimo tego że na pierwszy rzut oka wygląda jak lokalna, to nadal sobie istnieje w pamięci po zakończeniu wykonywania funkcji `f`. Funkcja się tylko do niej odwołuje.
+
+Nie są to wszystkie modyfikatory czasu życia jakie mamy dostępne (bo nie ma na razie sensu opisywać ich wszystkich), a to co opisałem jest uproszczonym opisem, ale na razie wystarczającym żeby pojąć same zasady działania zmiennych.
+
+## Podsumowanie
+
+Oczywiście zmiennych możemy wykorzystywać na wiele innych sposobów, niż zwykły odczyt wartości z wejścia i wypisanie go. Ich możliwości będę pokazywał stopniowo. Zacznę od typów, jakie istnieją w języku C++, które opiszę w następnej części kursu.
 [**Następna część - Podstawowe typy**](./%232---Podstawowe-typy)
