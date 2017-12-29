@@ -238,6 +238,7 @@ switch (x) {
         // ...
         break;
 }
+```
 
 ### Kiedy używać instrukcji `switch`
 
