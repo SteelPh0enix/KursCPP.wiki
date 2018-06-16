@@ -52,10 +52,34 @@ Jest ogromna ilość książek które są przeznaczone pod konkretne elementy j�
 
 ### Strony i kursy internetowe
 
-Tutaj dla początkujących mam tylko jedną pozycję, pozostałe będą suplementami, referencjami oraz poradnikami dotyczącymi języka. I od razu uprzedzam - wszystkie pozycje będą po angielsku. Nie znam w tej chwili żadnego ukończonego i dobrego kursu C++ po polsku, a stron poświęconych temu językowi w jezyku polskim nie przeglądam na tyle żeby je tu świadomie polecać.
+Tutaj dla początkujących mam tylko jedną pozycję, pozostałe będą suplementami, referencjami oraz poradnikami dotyczącymi języka. I od razu uprzedzam - wszystkie pozycje będą po angielsku. Nie znam w tej chwili żadnego ukończonego i dobrego kursu C++ po polsku, a stron poświęconych temu językowi w języku polskim nie przeglądam na tyle żeby je tu świadomie polecać.
 
 - **[LearnCpp.com](http://www.learncpp.com/).** Najlepszy darmowy i ogólnodostępny kurs języka C++ jaki w tym momencie znam. Bardzo dokładnie opisuje elementy języka oraz techniki w nim stosowane, jak również podstawy STLa. Świetna pozycja na start, żeby przekonać się czy ten język danej osobie się podoba.
+- **[C++ Reference](http://en.cppreference.com/w/).** Najlepsze referencje C++ jakie można znaleźć w internecie (lepsze są chyba tylko dokumenty ISO ze standardami, ale żeby je czytać trzeba być cyborgiem). Podstawowe źródło wiedzy na temat języka oraz bibloteki standardowej. Must-know dla każdego programisty C++.
 - **[C++ Super-FAQ](https://isocpp.org/faq).** Bardzo dobrze napisane FAQ języka C++ które odpowiada na ogromną ilość pytań i niejasności związanych z językiem oraz dobrymi praktykami.
 - **[C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md).** Prowadzone przez (między innymi) Bjarne Strostrup'a guideline'y, BARDZO szczegółowo opisujące zarówno sam język jak i wiele praktyk stosowanych w nim (lub takich, które powinno się stosować)
 - **[CppCon](https://www.youtube.com/user/CppCon).** YouTube'owy kanał na którym zamieszczane są nagrania z konferencji CppCon, na której poruszane są przeróżne tematy dotyczące C++a.
 - **[Bjarne Stroustrup's C++ Style and Technique FAQ](http://www.stroustrup.com/bs_faq2.html).** FAQ stworzone przez Bjarne Strostrupa dotyczące stylu języka C++ oraz technik w nim wykorzystywanych. Warto przeczytać przy migracji z innego języka.
+
+## Materiały których należy unikać
+
+Jak już wcześniej wspomniałem - nie znam żadnych materiałów w języku polskim które mógłbym w tej chwili z czystym sumieniem polecić, ale znam materiały które zdecydowanie mogę odradzić.
+
+- **[Mirosław Zelent - Kurs C++ (2013)](http://miroslawzelent.pl/kurs-c++/).** Popularność prawopodobnie zawdzięcza formie prowadzenia kursu, bo merytoryki w tym nie ma prawie żadnej. Kilka pierwszych odcinków jest *"znośnych"* (w bardzo dużym cudzysłowiu), ale im dalej się w to zagłębiamy tym jest gorzej. Główne grzechy tego kursu to:
+    1. **Mieszanie C z C++em.** Nie wiem czy jest to świadomy zabieg, wiem że nigdzie o tym nie mówi. Po prostu miesza techniki z C i C++a, nie patrząc na poprawność merytoryczną.
+    2. **Posługiwanie się bibliotekami zależnymi od systemu.** Pal licho *Windows.h*, *conio.h* to biblioteka z MS-DOSu! Tak, rozumiem - kurs przeznaczony dla początkujących, ale czy warto wrzucać takie biblioteki i uczyć ich używania tylko po to żeby mieć *fajny* efekt kliknięcia przycisku bez blokowania w terminalu lub zatrzymywać (na co jest odpowiednia funkcja w standardzie, o której oczywiście nie ma słowa w całym kursie) program na chwilę? Moim zdaniem absolutnie nie warto.
+    3. **Praktycznie zerowe omówienie STLa.** Ani słowa o kontenerach czy podstawowych algorytmach, co jest w tym momencie absolutną podstawą przy programowaniu w języku C++.
+    4. **Posługiwanie się przestarzałymi rozwiązaniami i standardami.** Mam dziwne wrażenie że nie ma tam wykorzystanego niczego co pojawiło się w (aktualnie obowiązkowym do nauczenia się) standardzie C++11, nie wspominając nawet o C++14 ani C++17. Kurs powstał w roku 2013. Dwa lata po wydaniu C++11. Nie wiem co powoduje że pan Zelent nie wspomniał o tym słowem.
+    5. **Brak chęci poprawienia kursów.** Słyszałem wiele opinii na temat Zelenta, słyszałem również że on sam miał z nimi styczność i zrobił dokładnie nic żeby to poprawić. Kurs jak był, tak jest fatalnej jakości.
+    6. **Nauka przestarzałych i niepoprawnych technik.** takich jak nadmierne używanie wskaźników oraz ręcznej alokacji pamięci lub nieużywanie kontenerów ze standardu. Gdybym dokładnie obejrzał cały kurs to prawdopodobnie znalazłbym takich przykładów o wieeele więcej
+    7. **Używanie przestarzałych kompilatorów i narzędzi.** Uczenie tworzenia GUI przy pomocy Borland C++ Buildera w wersji 6, wydanego w roku 2002. W roku 2018. Rozumiałbym jeszcze używanie nowszej wersji, wybaczyłbym gdyby kurs był merytoryczny. Ale nie jest.
+    8. **Nudna forma kursu.** Może to tylko moje subiektywne odczucie, ale tłumaczenie tej samej rzeczy trzykrotnie, przeciągając temat, nie trafia do mnie w żaden sposób.
+- **[Cpp0x](http://cpp0x.pl/kursy/).** Ten kurs był swego czasu dobry, nie przeczę, ale patrząc na niego w tej chwili wydaje mi się że kolejność rzeczy w nim jest troszkę toporna, oraz brakuje zintegrowanych w kursie nowości (które de facto pojawiają się, ale na koniec, jako osobne rozdziały). Mimo wszystko, nie polecałbym.
+- **[Karol Kuczmarski - Kurs C++ (aka. Od zera do gier kodera) (2004).](http://www.cs.put.poznan.pl/arybarczyk/Kurs%20C++.pdf)** Data wydania tej książki wiele mówi nam o tym jaki język C++ będzie tam opisywany. Na ten moment, zdecydowanie przestarzała. Znacznie lepiej jest sięgnąć po pozycję Strostrupa, jeśli chcemy mieć grubszą lekturę.
+- **Jerzy Grębosz - Symfonia C++ (1993).** Tak jak wyżej - WYJĄTKOWO przestarzała. Nie jestem w stanie się obiektywnie wypowiedzieć na temat Opus Magnum, w którym podobno jest C++11 (a powinno być i C++14 biorąc pod uwagę datę wydania, ale z jakiegoś powodu nie ma), ale jestem nieprzekonany. Strostrup lepszy.
+- **Stephen Prata - Język C++. Szkoła programowania. (oryginalny tytuł: C++ Primer Plus) (2013)**. Nie polecam jej z dwóch powodów - nie ma zbyt dobrych opinii ([patrz tutaj](https://accu.org/index.php?module=bookreviews&func=search&rid=1744)), oraz widziałem jaki kod piszą osoby które się z niej uczyły. Nie warto.
+
+Dodatkowo, polecam unikać kursów które
+
+- **Mają słabe opinie w internecie** - głównie należy patrzeć na merytorykę i dowiedzieć się dlaczego ludzie nie polecają danej książki/kursu, zamiast patrzeć na to dlaczego go polecają. Jest duża szansa że ktoś kto go nie poleca wie o czym mówi, a ktoś kto go poleca jeszcze nie wie o czym mówi (patrz: [efekt Krugera-Dunninga](https://pl.wikipedia.org/wiki/Efekt_Krugera-Dunninga))
+- **Oferują naukę w pewnym określonym czasie (C++ OD ZERA DO PRO W 30 DNI!!!11one)** - nie. To tak nie działa. Szczególnie z C++em, gdzie trzeba spędzić kilka miesięcy i pokonać dość stromą krzywą nauki żeby zacząć w nim pisać cokolwiek rozsądnego.
