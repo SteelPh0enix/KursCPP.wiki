@@ -6,13 +6,13 @@ Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne roz
 
 Ze względu na aktualny brak czasu na dokończenie kursu (ale, zbliżają się wakacje, więc prawopodobnie do niego ponownie siądę!) zamieszczam specjalny artykuł ze sprawdzonymi i polecanymi przeze mnie źródłami do nauki C++a.
 
-[Materiały do nauki C++'a](./Materialy-do-nauki.md)
+[Materiały do nauki C++'a](./Materialy-do-nauki)
 
 ## Kurs języka C++ - podstawy
 
 Poniższe rozdziały dotyczą absolutnych podstaw języka - składni, podstawowych wyrażeń i narzędzi.
 
-[Część 0: Hello, world!](./%230---Hello,-world!) - Opis języka C++ oraz prezentacja kilku środowisk programistycznych, których możesz używać do pisania kodu.
+[Część 0: Hello, world!](%230---Hello,-world) - Opis języka C++ oraz prezentacja kilku środowisk programistycznych, których możesz używać do pisania kodu.
 
 [Część 1: Zmienne](./%231---Zmienne) - Opis pojęcia zmiennej, oraz przykładowe zastosowania.
 
