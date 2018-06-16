@@ -4,6 +4,9 @@ Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne roz
 *Jeśli do danej części kursu nie ma linku, to znaczy że jeszcze nie jest napisana.*
 *Poniższy spis treści może ulec zmianie.*
 
+Ze względu na aktualny brak czasu na dokończenie kursu (ale, zbliżają się wakacje, więc prawopodobnie do niego ponownie siądę!) zamieszczam specjalny artykuł ze sprawdzonymi i polecanymi przeze mnie źródłami do nauki C++a.
+
+
 ## Kurs języka C++ - podstawy
 
 Poniższe rozdziały dotyczą absolutnych podstaw języka - składni, podstawowych wyrażeń i narzędzi.
@@ -154,7 +157,7 @@ Podsumowanie III - Swój własny vector - Wykorzystując poznane elementy język
 
 [Mutexy](http://en.cppreference.com/w/cpp/thread/mutex) i [zamki](http://en.cppreference.com/w/cpp/thread/lock_guard) - Obiekty będące w stanie zabezpieczyć wątki przed wyścigiem do danych (*data race*)
 
-[Asynchroniczność](http://en.cppreference.com/w/cpp/thread/async) - Bezpieczniejsza alternatywa dla wątków
+[Asynchroniczność](http://en.cppreference.com/w/cpp/thread/async) - Alternatywa dla wątków
 
 ## Artykuły
 
