@@ -16,6 +16,7 @@ Kurs dla początkującego powinien:
 - **Przedstawiać uproszczone koncepcje, bez wprowadzania w błąd.** Łatwo jest coś uprościć, ale równie łatwo jest to zrobić do takiego stopnia, że powstałe uproszczenie wprowadza w błąd. Takich sytuacji należy zdecydowanie unikać, ponieważ znacznie ciężej jest oduczyć się czegoś błędnego i nauczyć tego ponownie, niż rozszerzać definicję danej koncepcji.
 - **Nie wprowadzać rzeczy które w danym etapie kursu nie są wymagane.** Nawiązując do poprzedniego podpunktu, nie powinniśmy wprowadzać czegoś co w danej części kursu nie jest ważne, ponieważ narzut informacji może spowodować trudności w jej przyswojeniu. Lepiej przedstawić najpierw absolutne podstawy, a potem wprowadzać dodatkowe elementy.
 - **Zawierać opisy i przykłady znacznie dłuższe niż definicje.** Nawiązując do pierwszego podpunktu, nie wolno oczekiwać że newbie zrozumie coś na podstawie definicji. Każda rzecz która zostaje wprowadzona powinna zostać dość wyczerpująco (i nie przesadnie, nikt nie lubi czytać o tej samej rzeczy 3 razy) wyjaśniona, żeby mieć pewność że czytelnik ją rozumie. Dodatkowe przykłady są również wyjątkowo ważne i powinny iść w parze z opisem.
+- **Nie mieszać języka C z C++.** C++ w absolutnie żadnym wypadku nie powinien być traktowany jako rozszerzenie C, jedyne co ma wspólnego z nim to składnia i wsteczna kompatybilność C++'a z C (w dużym stopniu). Są to dwa diametralnie różne od siebie języki. Uczenie C (używanie praktyk z niego oraz bibliotek przeznaczonych pod ten język) w kursie poświęconym C++owi bez żadnego wspomnienia o tym dyskwalifikuje kurs z miejsca.
 
 Powyższych podpunktów (może oprócz czwartego) nie musi spełniać kurs dla kontynuujących naukę, lub zorientowany pod specyficzne rozwiązania i elementy języka, ale zawsze jest milej jeśli jest przystosowany dla ludzi, a nie tylko dla programistów.
 
@@ -51,4 +52,10 @@ Jest ogromna ilość książek które są przeznaczone pod konkretne elementy j�
 
 ### Strony i kursy internetowe
 
-Tutaj dla początkujących mam tylko jedną pozycję, pozostałe będą suplementami, referencjami oraz poradnikami dotyczącymi języka.
+Tutaj dla początkujących mam tylko jedną pozycję, pozostałe będą suplementami, referencjami oraz poradnikami dotyczącymi języka. I od razu uprzedzam - wszystkie pozycje będą po angielsku. Nie znam w tej chwili żadnego ukończonego i dobrego kursu C++ po polsku, a stron poświęconych temu językowi w jezyku polskim nie przeglądam na tyle żeby je tu świadomie polecać.
+
+- **[LearnCpp.com](http://www.learncpp.com/).** Najlepszy darmowy i ogólnodostępny kurs języka C++ jaki w tym momencie znam. Bardzo dokładnie opisuje elementy języka oraz techniki w nim stosowane, jak również podstawy STLa. Świetna pozycja na start, żeby przekonać się czy ten język danej osobie się podoba.
+- **[C++ Super-FAQ](https://isocpp.org/faq).** Bardzo dobrze napisane FAQ języka C++ które odpowiada na ogromną ilość pytań i niejasności związanych z językiem oraz dobrymi praktykami.
+- **[C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md).** Prowadzone przez (między innymi) Bjarne Strostrup'a guideline'y, BARDZO szczegółowo opisujące zarówno sam język jak i wiele praktyk stosowanych w nim (lub takich, które powinno się stosować)
+- **[CppCon](https://www.youtube.com/user/CppCon).** YouTube'owy kanał na którym zamieszczane są nagrania z konferencji CppCon, na której poruszane są przeróżne tematy dotyczące C++a.
+- **[Bjarne Stroustrup's C++ Style and Technique FAQ](http://www.stroustrup.com/bs_faq2.html).** FAQ stworzone przez Bjarne Strostrupa dotyczące stylu języka C++ oraz technik w nim wykorzystywanych. Warto przeczytać przy migracji z innego języka.
