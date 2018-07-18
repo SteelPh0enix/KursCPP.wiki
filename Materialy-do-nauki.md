@@ -60,6 +60,7 @@ Tutaj dla początkujących mam tylko jedną pozycję, pozostałe będą suplemen
 - **[C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md).** Prowadzone przez (między innymi) Bjarne Stroustrup'a guideline'y, BARDZO szczegółowo opisujące zarówno sam język jak i wiele praktyk stosowanych w nim (lub takich, które powinno się stosować)
 - **[CppCon](https://www.youtube.com/user/CppCon).** YouTube'owy kanał na którym zamieszczane są nagrania z konferencji CppCon, na której poruszane są przeróżne tematy dotyczące C++a.
 - **[Bjarne Stroustrup's C++ Style and Technique FAQ](http://www.stroustrup.com/bs_faq2.html).** FAQ stworzone przez Bjarne Stroustrupa dotyczące stylu języka C++ oraz technik w nim wykorzystywanych. Warto przeczytać przy migracji z innego języka.
+- **[Goalkicker - Free Programming Books](https://goalkicker.com/).** Zbiór książek do przeróżnych języków programowania, w tym C++a. Bardzo dobrze napisany i często aktualizowany, nie jest przeznaczony dla kompletnych newbies ale jako suplement i referencje sprawdza się idealnie.
 
 ## Materiały których należy unikać
 
