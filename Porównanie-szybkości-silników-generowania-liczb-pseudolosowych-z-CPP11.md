@@ -75,6 +75,6 @@ int main() {
 }
 ```
 
-Proste? Proste. Czytelne. Bezpieczniejsze i szybsze. Jedyne co może nas zniechęcić to to magiczne generowanie seeda - można tutaj użyć na przykład ``std::time(0)``, ale wolałem trzymać sie bibliotek C++owych.
+Proste? Proste. Czytelne. Bezpieczniejsze i szybsze. Jedyne co może nas zniechęcić to to magiczne generowanie seeda - można tutaj użyć na przykład ``std::time(nullptr)``, ale wolałem trzymać sie bibliotek C++owych.
 
 Projekt benchmarku dostępny jest [tutaj](https://github.com/SteelPh0enix/KursCPP/tree/master/RandomBenchmark). Przed użyciem należy pobrać i skompilować bibliotekę do benchmarków Google.
