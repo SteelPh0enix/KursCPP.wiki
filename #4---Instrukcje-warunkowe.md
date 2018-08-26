@@ -38,15 +38,15 @@ A co, jeśli chcemy żeby coś zostało wypisane kiedy x nie jest równe 10, i t
 ```cpp
 int x = 11;
 if (x == 10) {
-    std::cout << "x jest rowne 10!\n";
+    std::cout << "x jest rowne 10\n";
 } else {
-    std::cout << "x nie jest rowne 10!\n";
+    std::cout << "x nie jest rowne 10\n";
 }
 ```
 
-W tym wypadku x nie jest równe 10, więc zostanie wypisana druga wiadomość - `x nie jest rowne 10!`
+W tym wypadku x nie jest równe 10, więc zostanie wypisana druga wiadomość - `x nie jest rowne 10`
 
-Ale to nie wszystko - możemy jeszcze użyć połączenia `else if` w celu sprawdzenia innych warunków w jednej instrukcji warunkowej!
+Ale to nie wszystko - możemy jeszcze użyć połączenia `else if` w celu sprawdzenia innych warunków w jednej instrukcji warunkowej.
 
 Weźmy ten przykładowy kod:
 
