@@ -1,11 +1,6 @@
 # Kurs C++
 
-Witaj na moim GitHubie. W wiki tego repozytorium będę zamieszczał kolejne rozdziały mojego kursu, jak i również losowe artykuły na temat różnych aspektów tego języka oraz biblioteki standardowej, pisane w tak zwanym międzyczasie. Poniżej znajdziesz listę z rozdziałami kursu, oraz pojedynczymi artykułami. W [repozytorium](https://github.com/SteelPh0enix/KursCPP) znajdziesz kod do poszczególnych części kursu oraz artykułów.
-*Jeśli do danej części kursu nie ma linku, to znaczy że jeszcze nie jest napisana.*
-*Poniższy spis treści może ulec zmianie.*
-
-Ze względu na aktualny brak czasu na dokończenie kursu (ale, zbliżają się wakacje, więc prawopodobnie do niego ponownie siądę!) zamieszczam specjalny artykuł ze sprawdzonymi i polecanymi przeze mnie źródłami do nauki C++a.
-
+Na podstawie poniższego spisu treści prawdopodobnie powstanie niedługo videokurs C++a dla początkujących. Do tego momentu, sugeruję zapoznać się z poniższym artykułem jeśli szukasz sprawdzonych i dobrych źródeł nauki:
 [Materiały do nauki C++'a](./Materialy-do-nauki)
 
 ## Kurs języka C++ - podstawy
@@ -14,13 +9,13 @@ Poniższe rozdziały dotyczą absolutnych podstaw języka - składni, podstawowy
 
 [Część 0: Hello, world!](%230---Hello,-world) - Opis języka C++ oraz prezentacja kilku środowisk programistycznych, których możesz używać do pisania kodu.
 
-[Część 1: Zmienne](./%231---Zmienne) - Opis pojęcia zmiennej, oraz przykładowe zastosowania.
+Część 1: Zmienne - Opis pojęcia zmiennej, oraz przykładowe zastosowania.
 
-[Część 2: Podstawowe typy](./%232---Podstawowe-typy) - Lista podstawowych typów, jakie oferuje standard języka.
+Część 2: Podstawowe typy - Lista podstawowych typów, jakie oferuje standard języka.
 
-[Część 3: Operatory](./%233---Operatory) - Lista operatorów arytmetycznych oraz logicznych, wraz z przykładami ich użycia
+Część 3: Operatory - Lista operatorów arytmetycznych oraz logicznych, wraz z przykładami ich użycia
 
-[Część 4: Instrukcje warunkowe](./%234---Instrukcje-warunkowe) - Opis instrukcji warunkowych `if` oraz `switch`.
+Część 4: Instrukcje warunkowe - Opis instrukcji warunkowych `if` oraz `switch`.
 
 Część 5: Pętle - Opis podstawowych pętli: `while`, `do` i `for`.
 
@@ -165,10 +160,6 @@ Podsumowanie III - Swój własny vector - Wykorzystując poznane elementy język
 [Dlaczego `using namespace` to zła praktyka?](./Dlaczego-using-namespace-jest-złe) - Opis niebezpieczeństw związanych z nieświadomym używaniem `using namespace`, oraz alternatywy.
 
 [Porównanie szybkości silników generowania liczb pseudolosowych z C++11](./Porównanie-szybkości-silników-generowania-liczb-pseudolosowych-z-CPP11) - Benchmark silników generowania liczb pseudolosowych z biblioteki ``<random>``, porównanie ich ze starym ``std::rand`` i przykład użycia.
-
-O iteratorach i `range-based for` słów kilka - Korzyści płynące z używania standardowych kontenerów oraz iteratorów, oraz przykłady ich użycia
-
-Pisanie kodu bez IDE - Jak zacząć tworzenie programów w języku C++ z użyciem kompilatora GCC/MinGW używając jedynie edytora tekstu, terminala i opcjonalnie systemu budowania.
 
 ## Adnotacje
 
