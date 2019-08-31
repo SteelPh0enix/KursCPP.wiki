@@ -75,7 +75,6 @@ Jak już wcześniej wspomniałem - nie znam żadnych materiałów w języku pols
     6. **Nauka przestarzałych i niepoprawnych technik.** takich jak nadmierne używanie wskaźników oraz ręcznej alokacji pamięci lub nieużywanie kontenerów ze standardu. Gdybym dokładnie obejrzał cały kurs to prawdopodobnie znalazłbym takich przykładów o wieeele więcej
     7. **Używanie przestarzałych kompilatorów i narzędzi.** Uczenie tworzenia GUI przy pomocy Borland C++ Buildera w wersji 6, wydanego w roku 2002. W roku 2018. Rozumiałbym jeszcze używanie nowszej wersji, wybaczyłbym gdyby kurs był merytoryczny. Ale nie jest.
     8. **Nudna forma kursu.** Może to tylko moje subiektywne odczucie, ale tłumaczenie tej samej rzeczy trzykrotnie, przeciągając temat, nie trafia do mnie w żaden sposób.
-- **[Cpp0x](http://cpp0x.pl/kursy/).** Ten kurs był swego czasu dobry, nie przeczę, ale patrząc na niego w tej chwili wydaje mi się że kolejność rzeczy w nim jest troszkę toporna, oraz brakuje zintegrowanych w kursie nowości (które de facto pojawiają się, ale na koniec, jako osobne rozdziały). Mimo wszystko, nie polecałbym.
 - **[Karol Kuczmarski - Kurs C++ (aka. Od zera do gier kodera) (2004).](http://www.cs.put.poznan.pl/arybarczyk/Kurs%20C++.pdf)** Data wydania tej książki wiele mówi nam o tym jaki język C++ będzie tam opisywany. Na ten moment, zdecydowanie przestarzała. Znacznie lepiej jest sięgnąć po pozycję Stroustrupa, jeśli chcemy mieć grubszą lekturę.
 - **Jerzy Grębosz - Symfonia C++ (1993).** Tak jak wyżej - WYJĄTKOWO przestarzała. Nie jestem w stanie się obiektywnie wypowiedzieć na temat Opus Magnum, w którym podobno jest C++11 (a powinno być i C++14 biorąc pod uwagę datę wydania, ale z jakiegoś powodu nie ma), ale jestem nieprzekonany. Stroustrup lepszy.
 - **Stephen Prata - Język C++. Szkoła programowania. (oryginalny tytuł: C++ Primer Plus) (2013)**. Nie polecam jej z dwóch powodów - nie ma zbyt dobrych opinii ([patrz tutaj](https://accu.org/index.php?module=bookreviews&func=search&rid=1744)), oraz widziałem jaki kod piszą osoby które się z niej uczyły. Nie warto.
@@ -89,6 +88,9 @@ Dodatkowo, polecam unikać kursów które
 - **Oferują naukę w pewnym określonym czasie (C++ OD ZERA DO PRO W 30 DNI!!!11one)** - nie. To tak nie działa. Szczególnie z C++em, gdzie trzeba spędzić kilka miesięcy i pokonać dość stromą krzywą nauki żeby zacząć w nim pisać cokolwiek rozsądnego.
 - **Są stosunkowo stare** - szczególnie należy na to zwracać uwagę jeśli dane materiały powstały przed rokiem 2011 i nie ma do nich aktualizacji. Warto wtedy poszukać czegoś nowszego.
 - **Nie mówią o bibliotece standardowej** - To straszna zmora wielu kursów słabej jakości, zamiast wprowadzić udogodnienia, powodują że krzywa uczenia się jest jeszcze bardziej stroma
+
+**Aktualizacja 31.08.2019r.**
+- **Kurs [Cpp0x](http://cpp0x.pl/kursy/).** poprawił się, poprzez uporządkowanie spisu treści i włączenie paru podstawowych feature'ów stdliba na koniec. Nadal nie jest to ideał, ale jak na standardy polskich kursów to jest zdecydowanie lepiej niż było kiedyś. Wyciągam go tymczasowo ze strefy "niepolecanych" do strefy "jak nie masz innej alternatywy, to można po to sięgnąć".
 
 ## Podsumowanie
 
