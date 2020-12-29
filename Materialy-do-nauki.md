@@ -1,4 +1,4 @@
-# Z czego uczyć się C++'a w 2020 roku?
+# Z czego uczyć się C++'a w 2018 roku?
 
 Materiałów do nauki języka C++ jest mnóstwo, zarówno polskich, jak i anglojęzycznych. Nie jest trudno znaleźć rekomendację, czy od kolegi, czy biorąc pod lupę najpopularniejsze kursy/poradniki/książki, ale znaczna większość osób które zaczynają dopiero z programowaniem nie bierze pod uwagi jednej, bardzo ważnej rzeczy - jakości.
 
