@@ -62,6 +62,10 @@ Tutaj dla początkujących mam tylko jedną pozycję, pozostałe będą suplemen
 - **[Bjarne Stroustrup's C++ Style and Technique FAQ](http://www.stroustrup.com/bs_faq2.html).** FAQ stworzone przez Bjarne Stroustrupa dotyczące stylu języka C++ oraz technik w nim wykorzystywanych. Warto przeczytać przy migracji z innego języka.
 - **[Goalkicker - Free Programming Books](https://goalkicker.com/).** Zbiór książek do przeróżnych języków programowania, w tym C++a. Bardzo dobrze napisany i często aktualizowany, nie jest przeznaczony dla kompletnych newbies ale jako suplement i referencje sprawdza się idealnie.
 
+**Aktualizacja 29.11.2020r.**
+Znalazłem bardzo sympatyczny link w którym jest sensowna rozpiska materiałów do nauki cpp, anglojęzyczne ale bardzo polecam.
+https://gist.github.com/johnmcfarlane/1b2d9c83e4d3f700ba61e2df4077c613
+
 ## Materiały których należy unikać
 
 Jak już wcześniej wspomniałem - nie znam żadnych materiałów w języku polskim które mógłbym w tej chwili z czystym sumieniem polecić, ale znam materiały które zdecydowanie mogę odradzić.
@@ -91,10 +95,6 @@ Dodatkowo, polecam unikać kursów które
 
 **Aktualizacja 31.08.2019r.**
 - **Kurs [Cpp0x](http://cpp0x.pl/kursy/).** poprawił się, poprzez uporządkowanie spisu treści i włączenie paru podstawowych feature'ów stdliba na koniec. Nadal nie jest to ideał, ale jak na standardy polskich kursów to jest zdecydowanie lepiej niż było kiedyś. Wyciągam go tymczasowo ze strefy "niepolecanych" do strefy "jak nie masz innej alternatywy, to można po to sięgnąć".
-
-**Aktualizacja 29.11.2020r.**
-Znalazłem bardzo sympatyczny link w którym jest sensowna rozpiska materiałów do nauki cpp, anglojęzyczne ale bardzo polecam.
-https://gist.github.com/johnmcfarlane/1b2d9c83e4d3f700ba61e2df4077c613
 
 ## Podsumowanie
 
